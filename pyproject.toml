@@ -1,0 +1,10 @@
+[project]
+name = "mohamed-attia-ai-lab"
+version = "1.0.0"
+description = "AI Engineering Laboratory for Machine Learning, Deep Learning, Computer Vision, NLP and AI Automation."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
