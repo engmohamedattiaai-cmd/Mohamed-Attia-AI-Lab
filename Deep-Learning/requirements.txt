@@ -1,0 +1,19 @@
+# Deep Learning
+# Install PyTorch separately using the CUDA 11.8 command.
+
+# Image processing and data
+torchvision==0.21.0
+numpy
+pandas
+Pillow
+
+# Machine learning and evaluation
+scikit-learn
+
+# Visualization
+matplotlib
+
+# Utilities
+tqdm
+PyYAML
+tensorboard
