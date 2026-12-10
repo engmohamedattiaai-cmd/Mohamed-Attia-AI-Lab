@@ -1,0 +1,2 @@
+Model,Best_F1_Score,Execution_Time_Seconds,Iterations,Total_Fits,Best_Parameters
+random_forest,0.7243951511721295,54.34,30,150,"{'classifier__class_weight': 'balanced', 'classifier__max_depth': None, 'classifier__max_features': 'log2', 'classifier__min_samples_leaf': 2, 'classifier__min_samples_split': 9, 'classifier__n_estimators': 487}"

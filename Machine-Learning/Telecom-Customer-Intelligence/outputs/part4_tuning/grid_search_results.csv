@@ -1,0 +1,2 @@
+Model,Best F1-Score,Best Parameters,Execution Time (seconds),Combinations,Total Fits
+logistic_regression,0.732083659796166,"{'classifier__C': 1, 'classifier__class_weight': 'balanced', 'classifier__solver': 'liblinear'}",8.246000051498413,12,60
