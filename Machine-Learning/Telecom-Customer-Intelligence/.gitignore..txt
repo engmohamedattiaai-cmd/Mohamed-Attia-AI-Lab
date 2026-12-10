@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Sensitive files
+.env
+.env.*
+*.key
+
+# Exclude all CSV files
+*.csv
+
+# Testing cache
+.pytest_cache/
+.coverage

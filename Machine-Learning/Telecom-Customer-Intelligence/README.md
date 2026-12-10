@@ -1,66 +1,109 @@
 # Telecom Customer Intelligence
 
-**Machine Learning Capstone Project**
-
 ## Project Overview
-Telecom Customer Intelligence is an end-to-end Machine Learning project designed to analyze telecom customer data, predict customer churn, understand customer behavior, estimate monthly bills, and discover service purchasing patterns.
+Telecom Customer Intelligence is a Machine Learning project designed to analyze telecom customer data, predict customer churn, discover customer segments, identify service associations, and generate business recommendations.
 
-The project transforms raw telecom data into actionable insights that can help telecom companies improve customer retention, understand customer segments, and support data-driven business decisions.
+The project uses Python and several Machine Learning techniques to transform raw telecom data into actionable business insights.
 
 ## Project Objectives
-- Analyze telecom customer data and identify important patterns.
-- Perform data cleaning and exploratory data analysis (EDA).
-- Predict customer churn using multiple Machine Learning algorithms.
-- Estimate monthly customer bills using Regression models.
-- Segment customers based on usage behavior using Clustering.
-- Discover relationships between purchased services using Association Rule Mining.
-- Evaluate models using technical and business-oriented metrics.
+- Clean and prepare telecom customer datasets.
+- Perform Exploratory Data Analysis (EDA).
+- Predict customer monthly bills using Regression.
+- Predict customer churn using Classification.
+- Optimize machine learning models using Hyperparameter Tuning.
+- Segment customers using Clustering algorithms.
+- Discover relationships between telecom services using Association Rules.
+- Integrate customer segments with churn information.
+- Generate data-driven business recommendations.
 
-## Machine Learning Techniques
-### 1. Regression
-- Simple Linear Regression
-- Multiple Linear Regression
+## Project Structure
 
-### 2. Classification
-The project evaluates seven classification algorithms:
-- Logistic Regression
-- Decision Tree
-- Support Vector Machine (SVM)
-- K-Nearest Neighbors (KNN)
-- Naive Bayes
-- Random Forest
-- XGBoost
+```text
+Telecom_Customer_Intelligence/
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── src/
+│   ├── part1_data_cleaning/
+│   ├── part2_regression/
+│   ├── part3_classification/
+│   ├── part4_model_tuning/
+│   ├── part5_clustering/
+│   ├── part6_association/
+│   ├── part7_integration/
+│   ├── part8_business_report/
+│   └── utils/
+│
+├── tests/
+│
+├── models/
+│
+├── outputs/
+│
+├── main.py
+├── requirements.txt
+└── README.md
+```
 
-### 3. Clustering
-- K-Means
-- DBSCAN
-- Hierarchical Clustering
-- Principal Component Analysis (PCA)
+## Project Parts
 
-### 4. Association Rule Mining
-- Apriori Algorithm
-- Support
-- Confidence
-- Lift
+### Part 1: Data Cleaning and EDA
+- Data loading and inspection.
+- Missing value analysis and handling.
+- Duplicate detection.
+- Outlier detection.
+- Exploratory Data Analysis.
+- Data quality reporting.
 
-## Datasets
-The project uses three datasets:
-- `customers.csv`
-- `usage_behavior.csv`
-- `service_transactions.csv`
+### Part 2: Regression
+- Simple Linear Regression.
+- Multiple Linear Regression.
+- Model evaluation using R², RMSE, and MAE.
+- Coefficient analysis.
+- Residual analysis.
 
-The datasets contain customer demographic information, telecom usage behavior, and service transaction records.
+### Part 3: Classification
+- Customer churn prediction.
+- Training multiple classification algorithms.
+- Model evaluation and comparison.
+- Feature importance analysis.
+- Business cost comparison.
 
-## Project Workflow
-1. Data Collection and Understanding
-2. Data Cleaning and Preprocessing
-3. Exploratory Data Analysis
-4. Regression Modeling
-5. Classification Modeling
-6. Model Evaluation and Hyperparameter Tuning
-7. Customer Segmentation
-8. Association Rule Mining
-9. Business Insights and Recommendations
+### Part 4: Model Tuning
+- Cross-validation.
+- Grid Search.
+- Randomized Search.
+- Hyperparameter optimization.
+- Final model evaluation.
+
+### Part 5: Customer Segmentation
+- Data preprocessing and scaling.
+- K-Means clustering.
+- Hierarchical clustering.
+- DBSCAN clustering.
+- Principal Component Analysis (PCA).
+- Customer profiling and segment recommendations.
+
+### Part 6: Association Rules
+- Market basket preparation.
+- Service frequency analysis.
+- Apriori algorithm.
+- Association rule generation.
+- Bundle recommendations.
+
+### Part 7: Integration
+- Merge customer segments with customer data.
+- Analyze churn rates by segment.
+- Compare customer features across segments.
+
+### Part 8: Business Report
+- Churn insights.
+- Billing insights.
+- Segmentation insights.
+- Bundle insights.
+- Final business recommendations.
 
 ## Technologies Used
 - Python
@@ -69,28 +112,76 @@ The datasets contain customer demographic information, telecom usage behavior, a
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- XGBoost
+- SciPy
 - MLxtend
-- Jupyter Notebook
+- Joblib
+- Pytest
 
-## Key Results
-- Analyzed customer churn patterns and identified a churn rate of approximately 25.97%.
-- Evaluated seven classification algorithms.
-- Tuned Logistic Regression, achieving an F1-score of approximately 0.7308 on the test set.
-- Applied PCA, retaining approximately 92.42% of the variance using five components.
-- Compared multiple clustering approaches.
-- Evaluated classification models using a business cost framework.
+## Installation
 
-## Repository Structure
-The repository contains notebooks, source code, raw and processed datasets, trained models, evaluation outputs, reports, and submission materials.
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+cd Telecom_Customer_Intelligence
+```
+
+Create a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+Activate it on Windows:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Running the Project
+
+Run the main script:
+
+```bash
+python main.py
+```
+
+Individual project scripts can also be executed from the project root.
+
+## Running Tests
+
+Run all tests:
+
+```bash
+python -m pytest tests -v
+```
+
+## Outputs
+The project generates:
+- Data quality reports.
+- Exploratory analysis charts.
+- Regression evaluation results.
+- Classification evaluation metrics.
+- Tuned machine learning models.
+- Clustering visualizations and customer profiles.
+- Association rules and bundle recommendations.
+- Integrated customer segment reports.
+- Business recommendations.
 
 ## Author
-**Mohamed Attia Saad**
+Mohamed Attia Saad
 
-Machine Learning Engineer | AI Engineer
+Junior Machine Learning Engineer | AI Engineer
 
-GitHub: [engmohamedattiaai-cmd](https://github.com/engmohamedattiaai-cmd)
+Alexandria, Egypt
 
----
+## Project Status
+The project includes eight analytical parts covering data preparation, machine learning, customer segmentation, association analysis, integration, and business reporting.
 
-*This project was developed as a Machine Learning Capstone Project.*
+The main execution pipeline and final testing are subject to validation.
