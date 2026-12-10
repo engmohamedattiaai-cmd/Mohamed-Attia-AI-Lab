@@ -1,0 +1,2 @@
+model,feature,target,R2,RMSE,MAE,slope,intercept
+Simple Linear Regression,data_usage_gb,monthly_bill_egp,0.4390787714537986,143.82525494391163,104.05705707247203,3.1576969243003568,320.18168015749205
