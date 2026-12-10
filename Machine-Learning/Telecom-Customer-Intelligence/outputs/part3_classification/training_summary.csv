@@ -1,0 +1,8 @@
+Model,Training Accuracy
+logistic_regression,0.8648424543946932
+decision_tree,1.0
+svm,0.9075456053067993
+knn,0.8731343283582089
+naive_bayes,0.8486733001658375
+random_forest,1.0
+xgboost_model,1.0
