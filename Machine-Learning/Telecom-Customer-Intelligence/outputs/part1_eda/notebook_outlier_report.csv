@@ -1,0 +1,22 @@
+Dataset,Feature,Outlier Count,Outlier Percentage,Lower Bound,Upper Bound
+Customers,age,11,0.3648424543946932,4.0,68.0
+Customers,tenure_months,0,0.0,-33.5,74.5
+Customers,data_usage_gb,154,5.107794361525705,-33.449999999999996,79.75
+Customers,voice_minutes,5,0.16583747927031509,-112.0,696.0
+Customers,sms_count,2,0.06633499170812604,7.0,71.0
+Customers,num_services,0,0.0,-1.0,7.0
+Customers,support_calls,3,0.09950248756218905,-3.0,5.0
+Customers,late_payments,132,4.378109452736319,-1.5,2.5
+Customers,monthly_bill_egp,94,3.1177446102819237,-109.22000000000008,845.94
+Usage Behavior,avg_daily_data_mb,40,2.0,-2356.1499999999996,5209.25
+Usage Behavior,night_usage_pct,40,2.0,-19.500000000000004,63.7
+Usage Behavior,streaming_hours_week,0,0.0,-14.887500000000001,26.4125
+Usage Behavior,social_media_hours_week,0,0.0,-11.849999999999998,26.95
+Usage Behavior,gaming_hours_week,1,0.05,-8.25,13.75
+Usage Behavior,calls_per_day,188,9.4,-3.9999999999999996,14.399999999999999
+Usage Behavior,avg_call_minutes,86,4.3,-0.2500000000000002,4.95
+Usage Behavior,intl_calls_month,389,19.45,-4.5,7.5
+Usage Behavior,roaming_days_year,259,12.950000000000001,-12.0,20.0
+Usage Behavior,topups_per_month,4,0.2,-1.0,7.0
+Usage Behavior,app_count,0,0.0,-21.0,67.0
+Usage Behavior,video_call_hours_week,0,0.0,-2.1499999999999995,7.05
