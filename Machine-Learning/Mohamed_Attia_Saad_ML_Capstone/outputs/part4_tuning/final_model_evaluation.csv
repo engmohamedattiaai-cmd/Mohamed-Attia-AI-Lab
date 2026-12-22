@@ -1,0 +1,2 @@
+Selected Model,CV F1-Score,Test Accuracy,Test Precision,Test Recall,Test F1-Score
+Tuned Logistic Regression,0.732083659796166,0.8374792703150912,0.642512077294686,0.8471337579617835,0.7307692307692307

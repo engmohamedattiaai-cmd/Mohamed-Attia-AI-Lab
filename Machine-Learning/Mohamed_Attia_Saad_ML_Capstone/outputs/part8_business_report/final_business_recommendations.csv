@@ -1,0 +1,6 @@
+category,priority,recommendation
+Customer Retention,High,"Reduce customer churn, currently at 25.97%, through targeted retention campaigns."
+Customer Segmentation,High,Use customer segments to personalize marketing campaigns and service offers.
+Service Bundles,Medium,Use the top 10 association-rule bundle recommendations to design cross-selling campaigns.
+Revenue Optimization,Medium,Review monthly billing patterns and provide suitable plans based on customer usage.
+Model Monitoring,High,Monitor churn prediction performance regularly and retrain models when customer behavior changes.

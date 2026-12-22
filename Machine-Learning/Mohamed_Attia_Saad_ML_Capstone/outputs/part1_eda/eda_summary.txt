@@ -1,0 +1,41 @@
+
+==================================================
+CUSTOMERS
+==================================================
+       customer_id          age gender governorate  tenure_months contract_type      plan payment_method device_type has_home_internet  data_usage_gb  voice_minutes    sms_count  num_services  support_calls  late_payments  monthly_bill_egp churn
+count         3015  2925.000000   3015        3015    3015.000000          3015      3015           2955        3015              3015    2925.000000    2955.000000  3015.000000   3015.000000    3015.000000    3015.000000       3015.000000  3015
+unique        3000          NaN      2          10            NaN             6         3              4           3                 2            NaN            NaN          NaN           NaN            NaN            NaN               NaN     2
+top         C01353          NaN   Male       Cairo            NaN       Monthly  Standard  Mobile wallet     Android                No            NaN            NaN          NaN           NaN            NaN            NaN               NaN    No
+freq             2          NaN   1617         701            NaN          1533      1191            931        1891              1673            NaN            NaN          NaN           NaN            NaN            NaN               NaN  2232
+mean           NaN    36.156923    NaN         NaN      23.311443           NaN       NaN            NaN         NaN               NaN      28.861744     293.430457    39.026534      3.403980       1.277944       0.756551        408.742000   NaN
+std            NaN    11.273053    NaN         NaN      20.427324           NaN       NaN            NaN         NaN               NaN      38.985413     145.230159    11.297184      1.502481       1.127429       0.890730        195.879821   NaN
+min            NaN    18.000000    NaN         NaN       1.000000           NaN       NaN            NaN         NaN               NaN       2.000000      20.000000     5.000000      1.000000       0.000000       0.000000        126.020000   NaN
+25%            NaN    28.000000    NaN         NaN       7.000000           NaN       NaN            NaN         NaN               NaN       9.000000     191.000000    31.000000      2.000000       0.000000       0.000000        248.965000   NaN
+50%            NaN    36.000000    NaN         NaN      17.000000           NaN       NaN            NaN         NaN               NaN      19.700000     291.000000    41.000000      3.000000       1.000000       1.000000        370.550000   NaN
+75%            NaN    44.000000    NaN         NaN      34.000000           NaN       NaN            NaN         NaN               NaN      37.300000     393.000000    47.000000      4.000000       2.000000       1.000000        487.755000   NaN
+max            NaN    74.000000    NaN         NaN      72.000000           NaN       NaN            NaN         NaN               NaN    1288.800000     807.000000    68.000000      7.000000       6.000000       5.000000       1598.390000   NaN
+
+==================================================
+USAGE_BEHAVIOR
+==================================================
+       customer_id  avg_daily_data_mb  night_usage_pct  streaming_hours_week  social_media_hours_week  gaming_hours_week  calls_per_day  avg_call_minutes  intl_calls_month  roaming_days_year  topups_per_month    app_count  video_call_hours_week
+count         2000        2000.000000      2000.000000           2000.000000              1975.000000        2000.000000    2000.000000        2000.00000       2000.000000        2000.000000       2000.000000  2000.000000             2000.00000
+unique        2000                NaN              NaN                   NaN                      NaN                NaN            NaN               NaN               NaN                NaN               NaN          NaN                    NaN
+top         C00001                NaN              NaN                   NaN                      NaN                NaN            NaN               NaN               NaN                NaN               NaN          NaN                    NaN
+freq             1                NaN              NaN                   NaN                      NaN                NaN            NaN               NaN               NaN                NaN               NaN          NaN                    NaN
+mean           NaN        1399.681950        22.523350              5.118850                 7.807696           2.768950       6.533700           2.54280          2.643500           6.460000          3.557000    23.494500                2.53030
+std            NaN        1358.401177        14.688606              5.695329                 5.294717           3.396021       5.614551           1.18096          3.528687           8.435697          1.423293    12.627062                1.69866
+min            NaN           0.000000         0.000000              0.000000                 0.000000           0.000000       0.000000           0.10000          0.000000           0.000000          0.000000     0.000000                0.00000
+25%            NaN         480.875000        11.700000              0.600000                 2.700000           0.000000       2.900000           1.70000          0.000000           0.000000          2.000000    12.000000                1.30000
+50%            NaN         993.850000        19.250000              2.650000                 8.200000           1.200000       4.800000           2.30000          1.000000           3.000000          4.000000    26.000000                2.40000
+75%            NaN        2372.225000        32.500000             10.925000                12.400000           5.500000       7.500000           3.00000          3.000000           8.000000          4.000000    34.000000                3.60000
+max            NaN        8972.300000        94.000000             20.300000                19.800000          14.400000      49.900000           6.00000         13.000000          32.000000          8.000000    52.000000                6.90000
+
+==================================================
+SERVICE_TRANSACTIONS
+==================================================
+       transaction_id           service
+count           12993             12993
+unique           4500                13
+top            T03109  Mobile_Data_Pack
+freq               11              2338

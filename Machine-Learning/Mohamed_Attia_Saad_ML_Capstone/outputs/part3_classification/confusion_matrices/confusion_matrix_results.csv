@@ -1,0 +1,9 @@
+Model,TN,FP,FN,TP
+nobody_churns_baseline,1786,0,626,0
+logistic_regression,1656,130,210,416
+decision_tree,1546,240,243,383
+svm,1672,114,244,382
+knn,1617,169,290,336
+naive_bayes,1625,161,236,390
+random_forest,1699,87,269,357
+xgboost_model,1629,157,234,392

@@ -1,0 +1,5 @@
+category,metric,value,unit,business_insight
+Churn,Total Customers,3015.0,Customers,Total customer base analyzed
+Churn,Churned Customers,783.0,Customers,Customers who left the company
+Churn,Active Customers,2232.0,Customers,Customers who remained with the company
+Churn,Churn Rate,25.97,%,Percentage of customers who churned

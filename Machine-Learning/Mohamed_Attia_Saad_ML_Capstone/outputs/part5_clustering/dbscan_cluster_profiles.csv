@@ -1,0 +1,6 @@
+dbscan_cluster,avg_daily_data_mb,night_usage_pct,streaming_hours_week,social_media_hours_week,gaming_hours_week,calls_per_day,avg_call_minutes,intl_calls_month,roaming_days_year,topups_per_month,app_count,video_call_hours_week
+-1,5116.8,59.46,5.42,8.17,3.29,15.94,2.53,2.55,6.28,3.67,24.52,2.61
+0,2813.39,37.66,14.09,9.86,8.0,2.95,1.98,1.01,3.19,3.01,37.98,2.96
+1,326.19,12.28,1.07,2.27,0.59,2.9,1.5,0.45,1.32,5.0,7.9,0.45
+2,621.46,9.45,1.37,3.09,0.62,14.08,4.5,9.14,21.73,2.01,14.02,5.0
+3,1097.4,22.13,2.95,13.92,1.28,6.02,2.46,1.13,2.36,4.01,29.86,2.0

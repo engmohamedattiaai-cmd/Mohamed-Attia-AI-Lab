@@ -1,0 +1,4 @@
+Algorithm,Number_of_Clusters,Silhouette_Score
+DBSCAN,4,0.5647837509256495
+K-Means,6,0.5567972371617446
+Hierarchical Agglomerative,6,0.5565106501490099

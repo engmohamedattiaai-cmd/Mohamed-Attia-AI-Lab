@@ -1,0 +1,13 @@
+BILLING INSIGHTS
+
+- The Premium plan has the highest average monthly bill (729.21 EGP).
+- The 1-year contract type has the highest average monthly bill (573.75 EGP).
+- Customers with churn status 'Yes' have the higher average bill among the churn groups.
+
+BUSINESS RECOMMENDATIONS
+
+- Review pricing differences across customer plans.
+- Offer suitable packages based on customer usage behavior.
+- Monitor customers with high bills to reduce potential dissatisfaction.
+- Use billing prediction models to support revenue planning.
+- Evaluate pricing strategies alongside churn and customer satisfaction.

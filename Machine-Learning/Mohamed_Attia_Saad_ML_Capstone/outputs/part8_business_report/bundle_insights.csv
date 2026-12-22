@@ -1,0 +1,11 @@
+recommended_bundle,based_on_services,recommended_service,support,confidence,lift,priority
+"Intl_Calling, Router_Upgrade + Home_Internet, Roaming_Pack","Intl_Calling, Router_Upgrade","Home_Internet, Roaming_Pack",0.026444444444444444,0.8880597014925373,20.28562769906811,1
+"Home_Internet, Roaming_Pack + Intl_Calling, Router_Upgrade","Home_Internet, Roaming_Pack","Intl_Calling, Router_Upgrade",0.026444444444444444,0.6040609137055838,20.28562769906811,2
+"Roaming_Pack, Router_Upgrade + Home_Internet, Intl_Calling","Roaming_Pack, Router_Upgrade","Home_Internet, Intl_Calling",0.026444444444444444,0.7300613496932514,20.03217118060751,3
+"Home_Internet, Intl_Calling + Roaming_Pack, Router_Upgrade","Home_Internet, Intl_Calling","Roaming_Pack, Router_Upgrade",0.026444444444444444,0.725609756097561,20.03217118060751,4
+"Device_Installment, Router_Upgrade + Antivirus, Home_Internet","Device_Installment, Router_Upgrade","Antivirus, Home_Internet",0.030666666666666665,0.7976878612716762,13.394012595979639,5
+"Antivirus, Home_Internet + Device_Installment, Router_Upgrade","Antivirus, Home_Internet","Device_Installment, Router_Upgrade",0.030666666666666665,0.5149253731343283,13.394012595979637,6
+"Antivirus, Router_Upgrade + Device_Installment, Home_Internet","Antivirus, Router_Upgrade","Device_Installment, Home_Internet",0.030666666666666665,0.641860465116279,13.372093023255813,7
+"Device_Installment, Home_Internet + Antivirus, Router_Upgrade","Device_Installment, Home_Internet","Antivirus, Router_Upgrade",0.030666666666666665,0.6388888888888888,13.372093023255813,8
+"Antivirus, Streaming_Bundle + Device_Installment, Home_Internet","Antivirus, Streaming_Bundle","Device_Installment, Home_Internet",0.022222222222222223,0.5434782608695652,11.322463768115941,9
+"Device_Installment, Streaming_Bundle + Antivirus, Home_Internet","Device_Installment, Streaming_Bundle","Antivirus, Home_Internet",0.022222222222222223,0.6666666666666667,11.19402985074627,10

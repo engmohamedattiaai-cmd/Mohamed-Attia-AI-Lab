@@ -1,0 +1,7 @@
+customer_segment,total_customers,churn_rate,avg_tenure,avg_data_usage,avg_monthly_bill,business_recommendation
+5,17,35.29,20.47,25.21,393.59,High-priority retention campaigns
+4,23,34.78,14.61,27.65,376.07,High-priority retention campaigns
+0,565,26.55,24.73,30.01,410.14,Promote premium data packages
+2,523,26.39,22.27,29.24,402.17,Promote premium data packages
+3,454,24.23,23.79,30.09,421.57,Promote premium data packages
+1,418,22.73,24.49,26.77,400.77,Maintain engagement and monitor satisfaction

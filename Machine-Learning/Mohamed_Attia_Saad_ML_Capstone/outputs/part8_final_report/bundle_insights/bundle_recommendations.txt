@@ -1,0 +1,6 @@
+BUNDLE INSIGHTS AND RECOMMENDATIONS
+
+- Use reliable association rules to identify potential cross-selling opportunities.
+- Consider combined service offers only when supported by transaction-level evidence.
+- Validate proposed bundles through controlled marketing experiments.
+- Monitor bundle adoption, customer satisfaction, and revenue impact.

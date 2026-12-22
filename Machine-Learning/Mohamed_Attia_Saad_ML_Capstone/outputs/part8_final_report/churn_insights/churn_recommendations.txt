@@ -1,0 +1,7 @@
+CUSTOMER RETENTION RECOMMENDATIONS
+
+- Prioritize retention campaigns for customer groups with high observed churn rates.
+- Monitor customer support complaints and improve service response time.
+- Investigate payment difficulties and consider flexible payment options.
+- Review contract and plan offerings for customer groups with elevated churn.
+- Use the selected classification model to support customer risk prioritization after proper validation.

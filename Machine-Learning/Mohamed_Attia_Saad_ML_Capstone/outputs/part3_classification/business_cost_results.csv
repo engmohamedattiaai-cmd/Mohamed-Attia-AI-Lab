@@ -1,0 +1,9 @@
+Model,FN,FP,TP,Retention Offers Sent,Missed Customer Cost (EGP),Retention Offers Cost (EGP),Total Cost (EGP)
+logistic_regression,210,130,416,546,315000,109200,424200
+xgboost_model,234,157,392,549,351000,109800,460800
+naive_bayes,236,161,390,551,354000,110200,464200
+svm,244,114,382,496,366000,99200,465200
+decision_tree,243,240,383,623,364500,124600,489100
+random_forest,269,87,357,444,403500,88800,492300
+knn,290,169,336,505,435000,101000,536000
+nobody_churns_baseline,626,0,0,0,939000,0,939000

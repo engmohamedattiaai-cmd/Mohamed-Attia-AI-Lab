@@ -1,0 +1,7 @@
+Metric,Value
+Original K-Means Silhouette,0.5567972371617446
+HAC Silhouette,0.5565106501490099
+DBSCAN Silhouette (excluding noise),0.5647837509256495
+PCA Explained Variance,0.9242430728427495
+PCA K-Means Silhouette,0.66763883130656
+Final Number of Segments,6.0

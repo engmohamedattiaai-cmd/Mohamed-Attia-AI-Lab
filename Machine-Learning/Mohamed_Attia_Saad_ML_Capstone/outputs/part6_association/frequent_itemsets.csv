@@ -1,0 +1,169 @@
+support,itemsets,length
+0.5195555555555555,Mobile_Data_Pack,1
+0.3864444444444444,Home_Internet,1
+0.32355555555555554,Router_Upgrade,1
+0.32355555555555554,Extra_Minutes,1
+0.3011111111111111,"Home_Internet, Router_Upgrade",2
+0.2693333333333333,Streaming_Bundle,1
+0.2248888888888889,Mobile_Wallet,1
+0.19466666666666665,"Home_Internet, Streaming_Bundle",2
+0.17822222222222223,"Home_Internet, Mobile_Data_Pack",2
+0.16622222222222222,Cloud_Storage,1
+0.1608888888888889,"Router_Upgrade, Streaming_Bundle",2
+0.15955555555555556,"Home_Internet, Router_Upgrade, Streaming_Bundle",3
+0.15044444444444444,"Mobile_Data_Pack, Router_Upgrade",2
+0.14022222222222222,Antivirus,1
+0.13933333333333334,"Home_Internet, Mobile_Data_Pack, Router_Upgrade",3
+0.1351111111111111,Landline,1
+0.1348888888888889,"Extra_Minutes, Mobile_Data_Pack",2
+0.12577777777777777,"Home_Internet, Landline",2
+0.12555555555555556,"Extra_Minutes, Mobile_Wallet",2
+0.1228888888888889,"Mobile_Data_Pack, Streaming_Bundle",2
+0.12222222222222222,"Cloud_Storage, Streaming_Bundle",2
+0.11222222222222222,"Extra_Minutes, Home_Internet",2
+0.11155555555555556,Device_Installment,1
+0.10288888888888889,Roaming_Pack,1
+0.09888888888888889,Family_Line,1
+0.09488888888888888,"Family_Line, Mobile_Data_Pack",2
+0.09444444444444444,"Extra_Minutes, Router_Upgrade",2
+0.09333333333333334,"Antivirus, Device_Installment",2
+0.08777777777777777,"Extra_Minutes, Home_Internet, Router_Upgrade",3
+0.08755555555555555,"Home_Internet, Mobile_Data_Pack, Streaming_Bundle",3
+0.08511111111111111,Intl_Calling,1
+0.08511111111111111,"Mobile_Data_Pack, Mobile_Wallet",2
+0.08355555555555555,"Cloud_Storage, Home_Internet",2
+0.08155555555555556,"Extra_Minutes, Streaming_Bundle",2
+0.07844444444444444,"Intl_Calling, Roaming_Pack",2
+0.07333333333333333,"Mobile_Data_Pack, Router_Upgrade, Streaming_Bundle",3
+0.07288888888888889,"Home_Internet, Mobile_Data_Pack, Router_Upgrade, Streaming_Bundle",4
+0.07244444444444445,"Home_Internet, Landline, Router_Upgrade",3
+0.07244444444444445,"Landline, Router_Upgrade",2
+0.07244444444444445,"Cloud_Storage, Home_Internet, Streaming_Bundle",3
+0.07133333333333333,"Home_Internet, Mobile_Wallet",2
+0.07133333333333333,"Cloud_Storage, Mobile_Data_Pack",2
+0.06933333333333333,"Cloud_Storage, Router_Upgrade",2
+0.06777777777777778,"Antivirus, Mobile_Data_Pack",2
+0.06755555555555555,"Cloud_Storage, Home_Internet, Router_Upgrade",3
+0.06177777777777778,"Landline, Mobile_Data_Pack",2
+0.059555555555555556,"Antivirus, Home_Internet",2
+0.059111111111111114,"Extra_Minutes, Home_Internet, Streaming_Bundle",3
+0.059111111111111114,"Cloud_Storage, Router_Upgrade, Streaming_Bundle",3
+0.058888888888888886,"Extra_Minutes, Mobile_Data_Pack, Mobile_Wallet",3
+0.058888888888888886,"Mobile_Wallet, Router_Upgrade",2
+0.058666666666666666,"Cloud_Storage, Home_Internet, Router_Upgrade, Streaming_Bundle",4
+0.058,"Home_Internet, Landline, Mobile_Data_Pack",3
+0.05533333333333333,"Home_Internet, Mobile_Wallet, Router_Upgrade",3
+0.05311111111111111,"Cloud_Storage, Mobile_Data_Pack, Streaming_Bundle",3
+0.052444444444444446,"Mobile_Data_Pack, Roaming_Pack",2
+0.052222222222222225,"Device_Installment, Mobile_Data_Pack",2
+0.049777777777777775,"Extra_Minutes, Home_Internet, Mobile_Data_Pack",3
+0.04911111111111111,"Cloud_Storage, Extra_Minutes",2
+0.04911111111111111,"Mobile_Wallet, Streaming_Bundle",2
+0.04844444444444444,"Extra_Minutes, Home_Internet, Mobile_Wallet",3
+0.04822222222222222,"Landline, Streaming_Bundle",2
+0.048,"Device_Installment, Home_Internet",2
+0.04777777777777778,"Antivirus, Router_Upgrade",2
+0.04755555555555555,"Extra_Minutes, Router_Upgrade, Streaming_Bundle",3
+0.04688888888888889,"Extra_Minutes, Home_Internet, Router_Upgrade, Streaming_Bundle",4
+0.04688888888888889,"Home_Internet, Landline, Streaming_Bundle",3
+0.04555555555555556,"Antivirus, Home_Internet, Router_Upgrade",3
+0.04377777777777778,"Home_Internet, Roaming_Pack",2
+0.043333333333333335,"Antivirus, Extra_Minutes",2
+0.043333333333333335,"Antivirus, Device_Installment, Mobile_Data_Pack",3
+0.043111111111111114,"Intl_Calling, Mobile_Data_Pack",2
+0.042222222222222223,"Extra_Minutes, Mobile_Data_Pack, Router_Upgrade",3
+0.04088888888888889,"Antivirus, Streaming_Bundle",2
+0.04088888888888889,"Extra_Minutes, Mobile_Wallet, Router_Upgrade",3
+0.04088888888888889,"Antivirus, Device_Installment, Home_Internet",3
+0.04044444444444444,"Intl_Calling, Mobile_Data_Pack, Roaming_Pack",3
+0.04,"Extra_Minutes, Home_Internet, Mobile_Data_Pack, Router_Upgrade",4
+0.03844444444444445,"Device_Installment, Router_Upgrade",2
+0.03822222222222222,"Extra_Minutes, Home_Internet, Mobile_Wallet, Router_Upgrade",4
+0.03688888888888889,"Cloud_Storage, Extra_Minutes, Streaming_Bundle",3
+0.03688888888888889,"Device_Installment, Home_Internet, Router_Upgrade",3
+0.03688888888888889,"Extra_Minutes, Landline",2
+0.036444444444444446,"Extra_Minutes, Mobile_Data_Pack, Streaming_Bundle",3
+0.036444444444444446,"Home_Internet, Intl_Calling",2
+0.036222222222222225,"Roaming_Pack, Router_Upgrade",2
+0.036222222222222225,"Cloud_Storage, Home_Internet, Mobile_Data_Pack",3
+0.035111111111111114,"Family_Line, Home_Internet",2
+0.034666666666666665,"Home_Internet, Mobile_Wallet, Streaming_Bundle",3
+0.034444444444444444,"Extra_Minutes, Mobile_Wallet, Streaming_Bundle",3
+0.03422222222222222,"Family_Line, Home_Internet, Mobile_Data_Pack",3
+0.03422222222222222,"Home_Internet, Roaming_Pack, Router_Upgrade",3
+0.034,"Home_Internet, Intl_Calling, Roaming_Pack",3
+0.033777777777777775,"Home_Internet, Mobile_Data_Pack, Mobile_Wallet",3
+0.03333333333333333,"Extra_Minutes, Home_Internet, Landline",3
+0.03333333333333333,"Device_Installment, Extra_Minutes",2
+0.03333333333333333,"Device_Installment, Streaming_Bundle",2
+0.03222222222222222,"Landline, Mobile_Data_Pack, Router_Upgrade",3
+0.03222222222222222,"Home_Internet, Landline, Mobile_Data_Pack, Router_Upgrade",4
+0.03222222222222222,"Cloud_Storage, Mobile_Wallet",2
+0.032,"Antivirus, Device_Installment, Router_Upgrade",3
+0.03177777777777778,"Landline, Router_Upgrade, Streaming_Bundle",3
+0.03177777777777778,"Roaming_Pack, Streaming_Bundle",2
+0.03177777777777778,"Home_Internet, Landline, Router_Upgrade, Streaming_Bundle",4
+0.03133333333333333,"Antivirus, Home_Internet, Streaming_Bundle",3
+0.03088888888888889,"Cloud_Storage, Home_Internet, Mobile_Data_Pack, Streaming_Bundle",4
+0.03088888888888889,"Cloud_Storage, Mobile_Data_Pack, Router_Upgrade",3
+0.030666666666666665,"Antivirus, Device_Installment, Home_Internet, Router_Upgrade",4
+0.030444444444444444,"Cloud_Storage, Home_Internet, Mobile_Data_Pack, Router_Upgrade",4
+0.029777777777777778,"Intl_Calling, Router_Upgrade",2
+0.029555555555555557,"Antivirus, Device_Installment, Extra_Minutes",3
+0.029555555555555557,"Family_Line, Router_Upgrade",2
+0.028888888888888888,"Family_Line, Mobile_Data_Pack, Router_Upgrade",3
+0.028666666666666667,"Mobile_Data_Pack, Mobile_Wallet, Router_Upgrade",3
+0.028666666666666667,"Extra_Minutes, Roaming_Pack",2
+0.028444444444444446,"Antivirus, Device_Installment, Streaming_Bundle",3
+0.02822222222222222,"Antivirus, Home_Internet, Mobile_Data_Pack",3
+0.02822222222222222,"Intl_Calling, Roaming_Pack, Router_Upgrade",3
+0.028,"Mobile_Wallet, Router_Upgrade, Streaming_Bundle",3
+0.028,"Home_Internet, Intl_Calling, Router_Upgrade",3
+0.027777777777777776,"Extra_Minutes, Family_Line",2
+0.027555555555555555,"Home_Internet, Mobile_Wallet, Router_Upgrade, Streaming_Bundle",4
+0.027555555555555555,"Family_Line, Home_Internet, Router_Upgrade",3
+0.027333333333333334,"Landline, Mobile_Wallet",2
+0.02711111111111111,"Antivirus, Mobile_Wallet",2
+0.02688888888888889,"Home_Internet, Mobile_Data_Pack, Mobile_Wallet, Router_Upgrade",4
+0.02688888888888889,"Family_Line, Home_Internet, Mobile_Data_Pack, Router_Upgrade",4
+0.026444444444444444,"Home_Internet, Intl_Calling, Roaming_Pack, Router_Upgrade",4
+0.026444444444444444,"Extra_Minutes, Family_Line, Mobile_Data_Pack",3
+0.026,"Cloud_Storage, Mobile_Data_Pack, Router_Upgrade, Streaming_Bundle",4
+0.025777777777777778,"Cloud_Storage, Home_Internet, Mobile_Data_Pack, Router_Upgrade, Streaming_Bundle",5
+0.025777777777777778,"Intl_Calling, Streaming_Bundle",2
+0.025777777777777778,"Extra_Minutes, Home_Internet, Mobile_Data_Pack, Streaming_Bundle",4
+0.025333333333333333,"Antivirus, Router_Upgrade, Streaming_Bundle",3
+0.025111111111111112,"Antivirus, Home_Internet, Router_Upgrade, Streaming_Bundle",4
+0.024888888888888887,"Family_Line, Streaming_Bundle",2
+0.024888888888888887,"Device_Installment, Home_Internet, Streaming_Bundle",3
+0.024666666666666667,"Home_Internet, Landline, Mobile_Wallet",3
+0.024444444444444446,"Intl_Calling, Roaming_Pack, Streaming_Bundle",3
+0.024444444444444446,"Extra_Minutes, Home_Internet, Mobile_Wallet, Streaming_Bundle",4
+0.02422222222222222,"Cloud_Storage, Extra_Minutes, Home_Internet",3
+0.024,"Family_Line, Mobile_Data_Pack, Streaming_Bundle",3
+0.023333333333333334,"Extra_Minutes, Intl_Calling",2
+0.023333333333333334,"Home_Internet, Roaming_Pack, Streaming_Bundle",3
+0.02311111111111111,"Cloud_Storage, Mobile_Wallet, Streaming_Bundle",3
+0.02288888888888889,"Cloud_Storage, Extra_Minutes, Mobile_Wallet",3
+0.022444444444444444,"Antivirus, Cloud_Storage",2
+0.022222222222222223,"Antivirus, Device_Installment, Home_Internet, Streaming_Bundle",4
+0.022222222222222223,"Device_Installment, Home_Internet, Mobile_Data_Pack",3
+0.022,"Antivirus, Mobile_Data_Pack, Router_Upgrade",3
+0.022,"Extra_Minutes, Home_Internet, Mobile_Data_Pack, Mobile_Wallet",4
+0.021777777777777778,"Home_Internet, Mobile_Data_Pack, Roaming_Pack",3
+0.021777777777777778,"Cloud_Storage, Extra_Minutes, Home_Internet, Streaming_Bundle",4
+0.021777777777777778,"Landline, Mobile_Data_Pack, Streaming_Bundle",3
+0.021555555555555557,"Extra_Minutes, Home_Internet, Mobile_Data_Pack, Router_Upgrade, Streaming_Bundle",5
+0.021555555555555557,"Extra_Minutes, Intl_Calling, Roaming_Pack",3
+0.021555555555555557,"Extra_Minutes, Mobile_Data_Pack, Router_Upgrade, Streaming_Bundle",4
+0.021333333333333333,"Antivirus, Home_Internet, Mobile_Data_Pack, Router_Upgrade",4
+0.021111111111111112,"Home_Internet, Landline, Mobile_Data_Pack, Streaming_Bundle",4
+0.020888888888888887,"Cloud_Storage, Landline",2
+0.020888888888888887,"Device_Installment, Mobile_Wallet",2
+0.020666666666666667,"Cloud_Storage, Extra_Minutes, Mobile_Data_Pack",3
+0.02022222222222222,"Mobile_Data_Pack, Mobile_Wallet, Streaming_Bundle",3
+0.02022222222222222,"Device_Installment, Router_Upgrade, Streaming_Bundle",3
+0.02,"Antivirus, Landline",2
+0.02,"Antivirus, Extra_Minutes, Home_Internet",3
+0.02,"Antivirus, Extra_Minutes, Mobile_Data_Pack",3
+0.02,"Device_Installment, Home_Internet, Router_Upgrade, Streaming_Bundle",4

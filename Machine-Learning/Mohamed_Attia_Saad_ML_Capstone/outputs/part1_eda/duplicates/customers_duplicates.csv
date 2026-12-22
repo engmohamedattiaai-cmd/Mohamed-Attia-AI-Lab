@@ -1,0 +1,31 @@
+customer_id,age,gender,governorate,tenure_months,contract_type,plan,payment_method,device_type,has_home_internet,data_usage_gb,voice_minutes,sms_count,num_services,support_calls,late_payments,monthly_bill_egp,churn
+C01353,20.0,Male,Alexandria,1,Monthly,Basic,Mobile wallet,Android,No,12.7,25.0,23,7,0,0,205.79,No
+C01145,36.0,Male,Cairo,23,Monthly,Basic,Credit card,iPhone,Yes,8.6,396.0,33,2,3,2,259.02,Yes
+C02856,55.0,Female,Gharbia,29,2-Year,Basic,Bank transfer,Android,No,7.9,166.0,45,2,1,1,188.88,No
+C00100,25.0,Female,Aswan,1,1-Year,Standard,Cash at store,Android,No,45.8,26.0,28,5,2,0,477.64,No
+C02856,55.0,Female,Gharbia,29,2-Year,Basic,Bank transfer,Android,No,7.9,166.0,45,2,1,1,188.88,No
+C01099,48.0,Male,Cairo,9,Monthly,Standard,Cash at store,Android,Yes,24.5,362.0,36,3,0,0,423.38,No
+C01226,42.0,Male,Sharqia,1,Monthly,Premium,Mobile wallet,Android,Yes,45.3,269.0,39,4,0,0,661.04,Yes
+C01099,48.0,Male,Cairo,9,Monthly,Standard,Cash at store,Android,Yes,24.5,362.0,36,3,0,0,423.38,No
+C01353,20.0,Male,Alexandria,1,Monthly,Basic,Mobile wallet,Android,No,12.7,25.0,23,7,0,0,205.79,No
+C01226,42.0,Male,Sharqia,1,Monthly,Premium,Mobile wallet,Android,Yes,45.3,269.0,39,4,0,0,661.04,Yes
+C01958,22.0,Female,Aswan,35,2-Year,Premium,Mobile wallet,iPhone,No,54.1,281.0,25,7,3,1,694.44,No
+C00394,42.0,Female,Dakahlia,15,2-Year,Basic,Mobile wallet,iPhone,Yes,6.6,400.0,36,5,2,1,258.72,No
+C00029,41.0,Male,Cairo,29,2-Year,Standard,Cash at store,Android,Yes,13.4,558.0,40,6,0,1,372.06,No
+C01521,21.0,Male,Assiut,18,Monthly,Standard,Cash at store,Android,Yes,35.2,96.0,29,2,1,2,436.93,Yes
+C00352,46.0,Female,Sharqia,18,1-Year,Standard,Cash at store,Android,Yes,13.8,276.0,56,2,2,0,341.66,No
+C02088,30.0,Male,Giza,8,Monthly,Basic,Cash at store,Android,No,7.7,275.0,46,3,1,0,278.68,Yes
+C00352,46.0,Female,Sharqia,18,1-Year,Standard,Cash at store,Android,Yes,13.8,276.0,56,2,2,0,341.66,No
+C02021,36.0,Female,Cairo,61,1-Year,Premium,Mobile wallet,Android,Yes,73.2,554.0,43,3,1,1,790.13,No
+C01395,18.0,Male,Cairo,22,2-Year,Basic,Bank transfer,Android,Yes,8.1,20.0,24,1,0,0,228.37,No
+C01958,22.0,Female,Aswan,35,2-Year,Premium,Mobile wallet,iPhone,No,54.1,281.0,25,7,3,1,694.44,No
+C00298,32.0,Male,Dakahlia,46,Monthly,Standard,Mobile wallet,iPhone,No,77.8,386.0,40,3,0,1,610.3,No
+C00298,32.0,Male,Dakahlia,46,Monthly,Standard,Mobile wallet,iPhone,No,77.8,386.0,40,3,0,1,610.3,No
+C01145,36.0,Male,Cairo,23,Monthly,Basic,Credit card,iPhone,Yes,8.6,396.0,33,2,3,2,259.02,Yes
+C02088,30.0,Male,Giza,8,Monthly,Basic,Cash at store,Android,No,7.7,275.0,46,3,1,0,278.68,Yes
+C02021,36.0,Female,Cairo,61,1-Year,Premium,Mobile wallet,Android,Yes,73.2,554.0,43,3,1,1,790.13,No
+C01395,18.0,Male,Cairo,22,2-Year,Basic,Bank transfer,Android,Yes,8.1,20.0,24,1,0,0,228.37,No
+C00100,25.0,Female,Aswan,1,1-Year,Standard,Cash at store,Android,No,45.8,26.0,28,5,2,0,477.64,No
+C01521,21.0,Male,Assiut,18,Monthly,Standard,Cash at store,Android,Yes,35.2,96.0,29,2,1,2,436.93,Yes
+C00029,41.0,Male,Cairo,29,2-Year,Standard,Cash at store,Android,Yes,13.4,558.0,40,6,0,1,372.06,No
+C00394,42.0,Female,Dakahlia,15,2-Year,Basic,Mobile wallet,iPhone,Yes,6.6,400.0,36,5,2,1,258.72,No

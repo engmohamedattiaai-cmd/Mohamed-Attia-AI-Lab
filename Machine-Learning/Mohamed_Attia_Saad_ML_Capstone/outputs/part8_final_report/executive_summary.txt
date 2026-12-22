@@ -1,0 +1,67 @@
+
+TELECOM CUSTOMER INTELLIGENCE
+EXECUTIVE SUMMARY
+
+1. BUSINESS OBJECTIVE
+
+The project aims to analyze telecom customer data and develop
+machine learning solutions that support customer retention,
+billing prediction, behavioral segmentation, and service
+bundle discovery.
+
+2. CUSTOMER CHURN
+
+The analysis covered 3,015 customers.
+
+- Churned Customers: 783
+- Retained Customers: 2,232
+- Overall Churn Rate: 25.97%
+
+Customer churn represents an important business challenge.
+Identifying customers with a higher probability of leaving
+can help the company design targeted retention campaigns.
+
+3. BILLING PREDICTION
+
+Linear Regression models were developed to estimate monthly
+customer bills using customer usage and demographic features.
+
+Simple Regression R2: 0.4390787714537986
+Multiple Regression R2: 0.912311113077839
+
+4. CUSTOMER SEGMENTATION
+
+Clustering techniques were applied to identify behavioral
+groups based on customer usage patterns.
+
+Number of Identified Segments: 6
+PCA KMeans Silhouette Score: 0.66763883130656
+
+These segments can support targeted marketing strategies
+and personalized service recommendations.
+
+5. ASSOCIATION RULE MINING
+
+Apriori analysis was applied to service transaction data
+to investigate frequently occurring service combinations
+and potential cross-selling opportunities.
+
+6. BUSINESS VALUE
+
+The project provides analytical insights that can help
+telecom management:
+
+- Improve customer retention.
+- Identify high-risk customer segments.
+- Support data-driven billing decisions.
+- Develop targeted marketing campaigns.
+- Explore service cross-selling opportunities.
+
+7. CONCLUSION
+
+The Telecom Customer Intelligence project demonstrates how
+data analysis and machine learning can support better
+customer understanding and business decision-making.
+
+Further deployment and continuous monitoring are recommended
+before using the models in production.

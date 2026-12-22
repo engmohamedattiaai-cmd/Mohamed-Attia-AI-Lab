@@ -1,0 +1,7 @@
+contract_type,total_customers,churned_customers,churn_rate
+Monthly,1533,633,41.29
+monthly,16,5,31.25
+1-Year,865,118,13.64
+1-year,9,1,11.11
+2-Year,587,26,4.43
+2-year,5,0,0.0

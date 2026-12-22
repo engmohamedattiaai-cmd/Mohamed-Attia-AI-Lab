@@ -1,0 +1,31 @@
+TELECOM CUSTOMER INTELLIGENCE
+FINAL BUSINESS RECOMMENDATIONS
+
+AREA: Customer Retention
+RECOMMENDATION: Prioritize customers and segments with high observed churn rates.
+EXPECTED BENEFIT: Reduce customer loss and improve retention.
+
+AREA: Churn Prediction
+RECOMMENDATION: Use the selected Logistic Regression model to help identify customers at risk of churn.
+EXPECTED BENEFIT: Support proactive retention campaigns.
+
+AREA: Customer Support
+RECOMMENDATION: Investigate repeated support calls and improve response quality.
+EXPECTED BENEFIT: Improve customer satisfaction.
+
+AREA: Billing Optimization
+RECOMMENDATION: Review monthly billing patterns and align packages with customer usage.
+EXPECTED BENEFIT: Improve pricing decisions and revenue planning.
+
+AREA: Customer Segmentation
+RECOMMENDATION: Develop personalized marketing campaigns for behavioral customer segments.
+EXPECTED BENEFIT: Increase campaign relevance and engagement.
+
+AREA: Service Bundles
+RECOMMENDATION: Validate service combinations before launching cross-selling campaigns.
+EXPECTED BENEFIT: Identify potential additional revenue opportunities.
+
+AREA: Model Monitoring
+RECOMMENDATION: Monitor model performance and retrain models when customer behavior changes.
+EXPECTED BENEFIT: Maintain reliable analytical predictions.
+

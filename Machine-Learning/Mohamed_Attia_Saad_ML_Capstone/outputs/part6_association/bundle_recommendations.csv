@@ -1,0 +1,197 @@
+recommended_bundle,based_on_services,recommended_service,support,confidence,lift
+"Intl_Calling, Router_Upgrade + Home_Internet, Roaming_Pack","Intl_Calling, Router_Upgrade","Home_Internet, Roaming_Pack",0.026444444444444444,0.8880597014925373,20.28562769906811
+"Home_Internet, Roaming_Pack + Intl_Calling, Router_Upgrade","Home_Internet, Roaming_Pack","Intl_Calling, Router_Upgrade",0.026444444444444444,0.6040609137055838,20.28562769906811
+"Roaming_Pack, Router_Upgrade + Home_Internet, Intl_Calling","Roaming_Pack, Router_Upgrade","Home_Internet, Intl_Calling",0.026444444444444444,0.7300613496932514,20.03217118060751
+"Home_Internet, Intl_Calling + Roaming_Pack, Router_Upgrade","Home_Internet, Intl_Calling","Roaming_Pack, Router_Upgrade",0.026444444444444444,0.725609756097561,20.03217118060751
+"Device_Installment, Router_Upgrade + Antivirus, Home_Internet","Device_Installment, Router_Upgrade","Antivirus, Home_Internet",0.030666666666666665,0.7976878612716762,13.394012595979639
+"Antivirus, Home_Internet + Device_Installment, Router_Upgrade","Antivirus, Home_Internet","Device_Installment, Router_Upgrade",0.030666666666666665,0.5149253731343283,13.394012595979637
+"Antivirus, Router_Upgrade + Device_Installment, Home_Internet","Antivirus, Router_Upgrade","Device_Installment, Home_Internet",0.030666666666666665,0.641860465116279,13.372093023255813
+"Device_Installment, Home_Internet + Antivirus, Router_Upgrade","Device_Installment, Home_Internet","Antivirus, Router_Upgrade",0.030666666666666665,0.6388888888888888,13.372093023255813
+"Antivirus, Streaming_Bundle + Device_Installment, Home_Internet","Antivirus, Streaming_Bundle","Device_Installment, Home_Internet",0.022222222222222223,0.5434782608695652,11.322463768115941
+"Device_Installment, Streaming_Bundle + Antivirus, Home_Internet","Device_Installment, Streaming_Bundle","Antivirus, Home_Internet",0.022222222222222223,0.6666666666666667,11.19402985074627
+"Intl_Calling, Streaming_Bundle + Roaming_Pack","Intl_Calling, Streaming_Bundle",Roaming_Pack,0.024444444444444446,0.9482758620689655,9.216504058985626
+"Intl_Calling, Router_Upgrade + Roaming_Pack","Intl_Calling, Router_Upgrade",Roaming_Pack,0.02822222222222222,0.9477611940298507,9.211501885819283
+"Home_Internet, Intl_Calling, Router_Upgrade + Roaming_Pack","Home_Internet, Intl_Calling, Router_Upgrade",Roaming_Pack,0.026444444444444444,0.9444444444444444,9.1792656587473
+"Roaming_Pack, Router_Upgrade + Intl_Calling","Roaming_Pack, Router_Upgrade",Intl_Calling,0.02822222222222222,0.7791411042944785,9.154399397715805
+"Home_Internet, Roaming_Pack + Intl_Calling","Home_Internet, Roaming_Pack",Intl_Calling,0.034,0.7766497461928935,9.125127566235042
+"Intl_Calling, Mobile_Data_Pack + Roaming_Pack","Intl_Calling, Mobile_Data_Pack",Roaming_Pack,0.04044444444444444,0.9381443298969071,9.118033443922423
+"Home_Internet, Roaming_Pack, Router_Upgrade + Intl_Calling","Home_Internet, Roaming_Pack, Router_Upgrade",Intl_Calling,0.026444444444444444,0.7727272727272727,9.079041063375268
+"Home_Internet, Intl_Calling + Roaming_Pack","Home_Internet, Intl_Calling",Roaming_Pack,0.034,0.9329268292682927,9.067323394616237
+"Mobile_Data_Pack, Roaming_Pack + Intl_Calling","Mobile_Data_Pack, Roaming_Pack",Intl_Calling,0.04044444444444444,0.771186440677966,9.06093729256096
+"Roaming_Pack, Streaming_Bundle + Intl_Calling","Roaming_Pack, Streaming_Bundle",Intl_Calling,0.024444444444444446,0.7692307692307693,9.037959429604339
+"Extra_Minutes, Intl_Calling + Roaming_Pack","Extra_Minutes, Intl_Calling",Roaming_Pack,0.021555555555555557,0.9238095238095239,8.978710274606604
+Intl_Calling + Roaming_Pack,Intl_Calling,Roaming_Pack,0.07844444444444444,0.9216710182767623,8.957925663597042
+Roaming_Pack + Intl_Calling,Roaming_Pack,Intl_Calling,0.07844444444444444,0.7624190064794816,8.957925663597042
+"Extra_Minutes, Roaming_Pack + Intl_Calling","Extra_Minutes, Roaming_Pack",Intl_Calling,0.021555555555555557,0.751937984496124,8.834780496690753
+"Device_Installment, Home_Internet, Streaming_Bundle + Antivirus","Device_Installment, Home_Internet, Streaming_Bundle",Antivirus,0.022222222222222223,0.8928571428571429,6.367443966493095
+"Antivirus, Home_Internet, Streaming_Bundle + Device_Installment","Antivirus, Home_Internet, Streaming_Bundle",Device_Installment,0.022222222222222223,0.7092198581560284,6.357548529287107
+"Device_Installment, Extra_Minutes + Antivirus","Device_Installment, Extra_Minutes",Antivirus,0.029555555555555557,0.8866666666666667,6.323296354992077
+"Antivirus, Streaming_Bundle + Device_Installment","Antivirus, Streaming_Bundle",Device_Installment,0.028444444444444446,0.6956521739130435,6.235925861770309
+"Antivirus, Home_Internet + Device_Installment","Antivirus, Home_Internet",Device_Installment,0.04088888888888889,0.6865671641791045,6.154486531485996
+"Antivirus, Extra_Minutes + Device_Installment","Antivirus, Extra_Minutes",Device_Installment,0.029555555555555557,0.6820512820512821,6.114005516395954
+"Device_Installment, Streaming_Bundle + Antivirus","Device_Installment, Streaming_Bundle",Antivirus,0.028444444444444446,0.8533333333333334,6.085578446909667
+"Device_Installment, Home_Internet + Antivirus","Device_Installment, Home_Internet",Antivirus,0.04088888888888889,0.8518518518518519,6.075013206550449
+"Antivirus, Home_Internet, Router_Upgrade + Device_Installment","Antivirus, Home_Internet, Router_Upgrade",Device_Installment,0.030666666666666665,0.673170731707317,6.03439898940822
+"Antivirus, Router_Upgrade + Device_Installment","Antivirus, Router_Upgrade",Device_Installment,0.032,0.6697674418604651,6.0038914110997865
+Device_Installment + Antivirus,Device_Installment,Antivirus,0.09333333333333334,0.8366533864541833,5.96662478453855
+Antivirus + Device_Installment,Antivirus,Device_Installment,0.09333333333333334,0.6656101426307449,5.96662478453855
+"Device_Installment, Router_Upgrade + Antivirus","Device_Installment, Router_Upgrade",Antivirus,0.032,0.8323699421965317,5.936077242289054
+"Device_Installment, Home_Internet, Router_Upgrade + Antivirus","Device_Installment, Home_Internet, Router_Upgrade",Antivirus,0.030666666666666665,0.8313253012048193,5.928627346151643
+"Device_Installment, Mobile_Data_Pack + Antivirus","Device_Installment, Mobile_Data_Pack",Antivirus,0.043333333333333335,0.8297872340425532,5.917658562902519
+"Mobile_Wallet, Router_Upgrade + Extra_Minutes, Home_Internet","Mobile_Wallet, Router_Upgrade","Extra_Minutes, Home_Internet",0.03822222222222222,0.6490566037735849,5.783672706893331
+"Antivirus, Mobile_Data_Pack + Device_Installment","Antivirus, Mobile_Data_Pack",Device_Installment,0.043333333333333335,0.6393442622950819,5.731173665991769
+"Home_Internet, Mobile_Wallet + Extra_Minutes, Router_Upgrade","Home_Internet, Mobile_Wallet","Extra_Minutes, Router_Upgrade",0.03822222222222222,0.5358255451713395,5.673446948873007
+"Family_Line, Router_Upgrade + Home_Internet, Mobile_Data_Pack","Family_Line, Router_Upgrade","Home_Internet, Mobile_Data_Pack",0.02688888888888889,0.9097744360902256,5.104719404496278
+"Family_Line, Home_Internet + Mobile_Data_Pack, Router_Upgrade","Family_Line, Home_Internet","Mobile_Data_Pack, Router_Upgrade",0.02688888888888889,0.7658227848101266,5.090402557822112
+"Cloud_Storage, Home_Internet, Mobile_Data_Pack + Router_Upgrade, Streaming_Bundle","Cloud_Storage, Home_Internet, Mobile_Data_Pack","Router_Upgrade, Streaming_Bundle",0.025777777777777778,0.7116564417177914,4.423278988577433
+"Cloud_Storage, Home_Internet + Router_Upgrade, Streaming_Bundle","Cloud_Storage, Home_Internet","Router_Upgrade, Streaming_Bundle",0.058666666666666666,0.7021276595744681,4.364053132714235
+"Cloud_Storage, Router_Upgrade + Home_Internet, Streaming_Bundle","Cloud_Storage, Router_Upgrade","Home_Internet, Streaming_Bundle",0.058666666666666666,0.8461538461538461,4.34668071654373
+"Cloud_Storage, Mobile_Data_Pack, Router_Upgrade + Home_Internet, Streaming_Bundle","Cloud_Storage, Mobile_Data_Pack, Router_Upgrade","Home_Internet, Streaming_Bundle",0.025777777777777778,0.8345323741007195,4.286981373805066
+"Cloud_Storage, Extra_Minutes, Home_Internet + Streaming_Bundle","Cloud_Storage, Extra_Minutes, Home_Internet",Streaming_Bundle,0.021777777777777778,0.8990825688073395,3.3381778544826965
+"Cloud_Storage, Home_Internet, Router_Upgrade + Streaming_Bundle","Cloud_Storage, Home_Internet, Router_Upgrade",Streaming_Bundle,0.058666666666666666,0.868421052631579,3.2243355914538827
+"Cloud_Storage, Home_Internet + Streaming_Bundle","Cloud_Storage, Home_Internet",Streaming_Bundle,0.07244444444444445,0.8670212765957448,3.219138403202023
+"Cloud_Storage, Home_Internet, Mobile_Data_Pack + Streaming_Bundle","Cloud_Storage, Home_Internet, Mobile_Data_Pack",Streaming_Bundle,0.03088888888888889,0.852760736196319,3.166190852214056
+"Cloud_Storage, Router_Upgrade + Streaming_Bundle","Cloud_Storage, Router_Upgrade",Streaming_Bundle,0.059111111111111114,0.8525641025641026,3.165460776846916
+"Cloud_Storage, Home_Internet, Mobile_Data_Pack, Router_Upgrade + Streaming_Bundle","Cloud_Storage, Home_Internet, Mobile_Data_Pack, Router_Upgrade",Streaming_Bundle,0.025777777777777778,0.8467153284671532,3.1437450314374504
+"Cloud_Storage, Mobile_Data_Pack, Router_Upgrade + Streaming_Bundle","Cloud_Storage, Mobile_Data_Pack, Router_Upgrade",Streaming_Bundle,0.026,0.841726618705036,3.1252225942018663
+"Cloud_Storage, Extra_Minutes + Streaming_Bundle","Cloud_Storage, Extra_Minutes",Streaming_Bundle,0.03688888888888889,0.751131221719457,2.788853545988083
+"Cloud_Storage, Mobile_Data_Pack + Streaming_Bundle","Cloud_Storage, Mobile_Data_Pack",Streaming_Bundle,0.05311111111111111,0.7445482866043613,2.764411955214213
+Cloud_Storage + Streaming_Bundle,Cloud_Storage,Streaming_Bundle,0.12222222222222222,0.7352941176470589,2.730052417006407
+"Antivirus, Router_Upgrade + Home_Internet, Streaming_Bundle","Antivirus, Router_Upgrade","Home_Internet, Streaming_Bundle",0.025111111111111112,0.5255813953488372,2.699904428161835
+"Device_Installment, Router_Upgrade + Home_Internet, Streaming_Bundle","Device_Installment, Router_Upgrade","Home_Internet, Streaming_Bundle",0.02,0.5202312138728323,2.6724206192097553
+"Cloud_Storage, Mobile_Wallet + Streaming_Bundle","Cloud_Storage, Mobile_Wallet",Streaming_Bundle,0.02311111111111111,0.7172413793103448,2.6630249231819736
+"Extra_Minutes, Mobile_Data_Pack, Router_Upgrade + Home_Internet, Streaming_Bundle","Extra_Minutes, Mobile_Data_Pack, Router_Upgrade","Home_Internet, Streaming_Bundle",0.021555555555555557,0.5105263157894737,2.6225666906993514
+"Cloud_Storage, Home_Internet, Mobile_Data_Pack + Router_Upgrade","Cloud_Storage, Home_Internet, Mobile_Data_Pack",Router_Upgrade,0.030444444444444444,0.8404907975460122,2.5976707341738017
+"Extra_Minutes, Mobile_Data_Pack, Router_Upgrade, Streaming_Bundle + Home_Internet","Extra_Minutes, Mobile_Data_Pack, Router_Upgrade, Streaming_Bundle",Home_Internet,0.021555555555555557,1.0,2.5876940770557795
+"Landline, Router_Upgrade + Home_Internet","Landline, Router_Upgrade",Home_Internet,0.07244444444444445,1.0,2.5876940770557795
+"Landline, Mobile_Data_Pack, Router_Upgrade + Home_Internet","Landline, Mobile_Data_Pack, Router_Upgrade",Home_Internet,0.03222222222222222,1.0,2.5876940770557795
+"Landline, Router_Upgrade, Streaming_Bundle + Home_Internet","Landline, Router_Upgrade, Streaming_Bundle",Home_Internet,0.03177777777777778,1.0,2.5876940770557795
+"Extra_Minutes, Home_Internet, Mobile_Data_Pack, Streaming_Bundle + Router_Upgrade","Extra_Minutes, Home_Internet, Mobile_Data_Pack, Streaming_Bundle",Router_Upgrade,0.021555555555555557,0.8362068965517242,2.5844306555513454
+"Cloud_Storage, Home_Internet, Mobile_Data_Pack, Streaming_Bundle + Router_Upgrade","Cloud_Storage, Home_Internet, Mobile_Data_Pack, Streaming_Bundle",Router_Upgrade,0.025777777777777778,0.8345323741007195,2.579255277097004
+"Home_Internet, Mobile_Data_Pack, Streaming_Bundle + Router_Upgrade","Home_Internet, Mobile_Data_Pack, Streaming_Bundle",Router_Upgrade,0.07288888888888889,0.8324873096446701,2.5729346795336645
+"Mobile_Data_Pack, Router_Upgrade, Streaming_Bundle + Home_Internet","Mobile_Data_Pack, Router_Upgrade, Streaming_Bundle",Home_Internet,0.07288888888888889,0.993939393939394,2.572011082649381
+"Cloud_Storage, Router_Upgrade, Streaming_Bundle + Home_Internet","Cloud_Storage, Router_Upgrade, Streaming_Bundle",Home_Internet,0.058666666666666666,0.9924812030075187,2.568237730611751
+"Router_Upgrade, Streaming_Bundle + Home_Internet","Router_Upgrade, Streaming_Bundle",Home_Internet,0.15955555555555556,0.9917127071823205,2.5662490985166433
+"Cloud_Storage, Mobile_Data_Pack, Router_Upgrade, Streaming_Bundle + Home_Internet","Cloud_Storage, Mobile_Data_Pack, Router_Upgrade, Streaming_Bundle",Home_Internet,0.025777777777777778,0.9914529914529915,2.5655770336621404
+"Antivirus, Router_Upgrade, Streaming_Bundle + Home_Internet","Antivirus, Router_Upgrade, Streaming_Bundle",Home_Internet,0.025111111111111112,0.9912280701754387,2.564995006204413
+"Device_Installment, Router_Upgrade, Streaming_Bundle + Home_Internet","Device_Installment, Router_Upgrade, Streaming_Bundle",Home_Internet,0.02,0.989010989010989,2.559257878406815
+"Extra_Minutes, Router_Upgrade, Streaming_Bundle + Home_Internet","Extra_Minutes, Router_Upgrade, Streaming_Bundle",Home_Internet,0.04688888888888889,0.985981308411215,2.5514179918634086
+"Cloud_Storage, Mobile_Data_Pack, Router_Upgrade + Home_Internet","Cloud_Storage, Mobile_Data_Pack, Router_Upgrade",Home_Internet,0.030444444444444444,0.9856115107913669,2.5504610687528184
+"Mobile_Wallet, Router_Upgrade, Streaming_Bundle + Home_Internet","Mobile_Wallet, Router_Upgrade, Streaming_Bundle",Home_Internet,0.027555555555555555,0.9841269841269841,2.5466195678961636
+"Home_Internet, Streaming_Bundle + Router_Upgrade","Home_Internet, Streaming_Bundle",Router_Upgrade,0.15955555555555556,0.8196347031963471,2.5332116513623366
+"Cloud_Storage, Router_Upgrade + Home_Internet","Cloud_Storage, Router_Upgrade",Home_Internet,0.06755555555555555,0.9743589743589743,2.521342946874862
+"Landline, Streaming_Bundle + Home_Internet","Landline, Streaming_Bundle",Home_Internet,0.04688888888888889,0.9723502304147466,2.516144932068062
+"Antivirus, Mobile_Data_Pack, Router_Upgrade + Home_Internet","Antivirus, Mobile_Data_Pack, Router_Upgrade",Home_Internet,0.021333333333333333,0.9696969696969697,2.509279105023786
+"Landline, Mobile_Data_Pack, Streaming_Bundle + Home_Internet","Landline, Mobile_Data_Pack, Streaming_Bundle",Home_Internet,0.021111111111111112,0.9693877551020409,2.5084789522479496
+"Cloud_Storage, Home_Internet, Streaming_Bundle + Router_Upgrade","Cloud_Storage, Home_Internet, Streaming_Bundle",Router_Upgrade,0.058666666666666666,0.8098159509202453,2.5028652329265824
+"Cloud_Storage, Home_Internet + Router_Upgrade","Cloud_Storage, Home_Internet",Router_Upgrade,0.06755555555555555,0.8085106382978723,2.498830956277765
+"Device_Installment, Home_Internet, Streaming_Bundle + Router_Upgrade","Device_Installment, Home_Internet, Streaming_Bundle",Router_Upgrade,0.02,0.8035714285714286,2.4835655416012563
+"Extra_Minutes, Home_Internet, Mobile_Data_Pack + Router_Upgrade","Extra_Minutes, Home_Internet, Mobile_Data_Pack",Router_Upgrade,0.04,0.8035714285714286,2.4835655416012563
+"Device_Installment, Router_Upgrade + Home_Internet","Device_Installment, Router_Upgrade",Home_Internet,0.03688888888888889,0.9595375722543351,2.4829896924350248
+"Antivirus, Device_Installment, Router_Upgrade + Home_Internet","Antivirus, Device_Installment, Router_Upgrade",Home_Internet,0.030666666666666665,0.9583333333333333,2.4798734905117885
+"Antivirus, Home_Internet, Streaming_Bundle + Router_Upgrade","Antivirus, Home_Internet, Streaming_Bundle",Router_Upgrade,0.025111111111111112,0.8014184397163121,2.4769113864858547
+"Antivirus, Router_Upgrade + Home_Internet","Antivirus, Router_Upgrade",Home_Internet,0.04555555555555556,0.9534883720930233,2.467336213006673
+"Home_Internet, Mobile_Data_Pack, Mobile_Wallet + Router_Upgrade","Home_Internet, Mobile_Data_Pack, Mobile_Wallet",Router_Upgrade,0.02688888888888889,0.7960526315789475,2.460327501445923
+"Home_Internet, Mobile_Wallet, Streaming_Bundle + Router_Upgrade","Home_Internet, Mobile_Wallet, Streaming_Bundle",Router_Upgrade,0.027555555555555555,0.7948717948717949,2.4566779374471683
+"Extra_Minutes, Home_Internet, Streaming_Bundle + Router_Upgrade","Extra_Minutes, Home_Internet, Streaming_Bundle",Router_Upgrade,0.04688888888888889,0.7932330827067668,2.4516132363876726
+"Extra_Minutes, Mobile_Data_Pack, Router_Upgrade + Home_Internet","Extra_Minutes, Mobile_Data_Pack, Router_Upgrade",Home_Internet,0.04,0.9473684210526315,2.4514996519475805
+"Roaming_Pack, Router_Upgrade + Home_Internet","Roaming_Pack, Router_Upgrade",Home_Internet,0.03422222222222222,0.9447852760736196,2.4448152629852147
+"Extra_Minutes, Home_Internet, Mobile_Wallet + Router_Upgrade","Extra_Minutes, Home_Internet, Mobile_Wallet",Router_Upgrade,0.03822222222222222,0.7889908256880733,2.4385018651073698
+"Intl_Calling, Router_Upgrade + Home_Internet","Intl_Calling, Router_Upgrade",Home_Internet,0.028,0.9402985074626866,2.4332048784255838
+"Mobile_Wallet, Router_Upgrade + Home_Internet","Mobile_Wallet, Router_Upgrade",Home_Internet,0.05533333333333333,0.939622641509434,2.4314559441014683
+"Landline, Mobile_Data_Pack + Home_Internet","Landline, Mobile_Data_Pack",Home_Internet,0.058,0.9388489208633094,2.429453791768196
+"Family_Line, Home_Internet, Mobile_Data_Pack + Router_Upgrade","Family_Line, Home_Internet, Mobile_Data_Pack",Router_Upgrade,0.02688888888888889,0.7857142857142857,2.428375196232339
+"Mobile_Data_Pack, Mobile_Wallet, Router_Upgrade + Home_Internet","Mobile_Data_Pack, Mobile_Wallet, Router_Upgrade",Home_Internet,0.02688888888888889,0.937984496124031,2.427216924990305
+"Family_Line, Home_Internet + Router_Upgrade","Family_Line, Home_Internet",Router_Upgrade,0.027555555555555555,0.7848101265822784,2.4255807483655585
+"Intl_Calling, Roaming_Pack, Router_Upgrade + Home_Internet","Intl_Calling, Roaming_Pack, Router_Upgrade",Home_Internet,0.026444444444444444,0.937007874015748,2.424689725745179
+"Extra_Minutes, Mobile_Wallet, Router_Upgrade + Home_Internet","Extra_Minutes, Mobile_Wallet, Router_Upgrade",Home_Internet,0.03822222222222222,0.9347826086956521,2.4189314198564893
+"Extra_Minutes, Home_Internet + Router_Upgrade","Extra_Minutes, Home_Internet",Router_Upgrade,0.08777777777777777,0.7821782178217821,2.417446414971167
+"Home_Internet, Mobile_Data_Pack + Router_Upgrade","Home_Internet, Mobile_Data_Pack",Router_Upgrade,0.13933333333333334,0.7817955112219451,2.416263599243649
+"Home_Internet, Roaming_Pack + Router_Upgrade","Home_Internet, Roaming_Pack",Router_Upgrade,0.03422222222222222,0.7817258883248731,2.41604841858649
+"Family_Line, Router_Upgrade + Home_Internet","Family_Line, Router_Upgrade",Home_Internet,0.027555555555555555,0.9323308270676691,2.4125869590595235
+Landline + Home_Internet,Landline,Home_Internet,0.12577777777777777,0.930921052631579,2.408938894101268
+"Family_Line, Mobile_Data_Pack, Router_Upgrade + Home_Internet","Family_Line, Mobile_Data_Pack, Router_Upgrade",Home_Internet,0.02688888888888889,0.9307692307692308,2.4085460255673024
+Router_Upgrade + Home_Internet,Router_Upgrade,Home_Internet,0.3011111111111111,0.9306318681318682,2.40819057308419
+Home_Internet + Router_Upgrade,Home_Internet,Router_Upgrade,0.3011111111111111,0.7791834387579069,2.40819057308419
+"Extra_Minutes, Router_Upgrade + Home_Internet","Extra_Minutes, Router_Upgrade",Home_Internet,0.08777777777777777,0.9294117647058824,2.4050333186753714
+"Home_Internet, Intl_Calling, Roaming_Pack + Router_Upgrade","Home_Internet, Intl_Calling, Roaming_Pack",Router_Upgrade,0.026444444444444444,0.7777777777777777,2.4038461538461537
+"Home_Internet, Mobile_Wallet + Router_Upgrade","Home_Internet, Mobile_Wallet",Router_Upgrade,0.05533333333333333,0.7757009345794392,2.397427339016124
+"Mobile_Data_Pack, Router_Upgrade + Home_Internet","Mobile_Data_Pack, Router_Upgrade",Home_Internet,0.13933333333333334,0.9261447562776958,2.396579300316062
+"Device_Installment, Home_Internet + Router_Upgrade","Device_Installment, Home_Internet",Router_Upgrade,0.03688888888888889,0.7685185185185185,2.375228937728938
+"Home_Internet, Intl_Calling + Router_Upgrade","Home_Internet, Intl_Calling",Router_Upgrade,0.028,0.7682926829268293,2.37453095684803
+"Antivirus, Home_Internet + Router_Upgrade","Antivirus, Home_Internet",Router_Upgrade,0.04555555555555556,0.7649253731343284,2.3641237493849436
+"Extra_Minutes, Landline + Home_Internet","Extra_Minutes, Landline",Home_Internet,0.03333333333333333,0.9036144578313253,2.33827778047209
+"Antivirus, Home_Internet, Mobile_Data_Pack + Router_Upgrade","Antivirus, Home_Internet, Mobile_Data_Pack",Router_Upgrade,0.021333333333333333,0.7559055118110236,2.3362464307346196
+"Landline, Mobile_Wallet + Home_Internet","Landline, Mobile_Wallet",Home_Internet,0.024666666666666667,0.9024390243902438,2.33523611831863
+"Antivirus, Device_Installment, Home_Internet + Router_Upgrade","Antivirus, Device_Installment, Home_Internet",Router_Upgrade,0.030666666666666665,0.7499999999999999,2.3179945054945055
+"Cloud_Storage, Mobile_Wallet + Extra_Minutes","Cloud_Storage, Mobile_Wallet",Extra_Minutes,0.02288888888888889,0.7103448275862069,2.195433876468359
+"Landline, Streaming_Bundle + Home_Internet, Router_Upgrade","Landline, Streaming_Bundle","Home_Internet, Router_Upgrade",0.03177777777777778,0.6589861751152074,2.1885149727073308
+"Home_Internet, Mobile_Wallet, Streaming_Bundle + Extra_Minutes","Home_Internet, Mobile_Wallet, Streaming_Bundle",Extra_Minutes,0.024444444444444446,0.7051282051282052,2.179311073541843
+"Mobile_Wallet, Streaming_Bundle + Extra_Minutes","Mobile_Wallet, Streaming_Bundle",Extra_Minutes,0.034444444444444444,0.7013574660633484,2.1676570036298544
+"Mobile_Wallet, Router_Upgrade + Extra_Minutes","Mobile_Wallet, Router_Upgrade",Extra_Minutes,0.04088888888888889,0.6943396226415095,2.1459672403068635
+"Mobile_Data_Pack, Mobile_Wallet + Extra_Minutes","Mobile_Data_Pack, Mobile_Wallet",Extra_Minutes,0.058888888888888886,0.6919060052219321,2.1384457578974554
+"Home_Internet, Mobile_Wallet, Router_Upgrade + Extra_Minutes","Home_Internet, Mobile_Wallet, Router_Upgrade",Extra_Minutes,0.03822222222222222,0.6907630522088353,2.1349132794915926
+"Home_Internet, Mobile_Wallet + Extra_Minutes","Home_Internet, Mobile_Wallet",Extra_Minutes,0.04844444444444444,0.6791277258566978,2.098952449419739
+"Home_Internet, Landline, Streaming_Bundle + Router_Upgrade","Home_Internet, Landline, Streaming_Bundle",Router_Upgrade,0.03177777777777778,0.6777251184834123,2.0946174678402167
+"Antivirus, Home_Internet, Router_Upgrade + Streaming_Bundle","Antivirus, Home_Internet, Router_Upgrade",Streaming_Bundle,0.025111111111111112,0.551219512195122,2.046607099734364
+"Antivirus, Streaming_Bundle + Home_Internet, Router_Upgrade","Antivirus, Streaming_Bundle","Home_Internet, Router_Upgrade",0.025111111111111112,0.6141304347826086,2.0395475693887373
+"Landline, Streaming_Bundle + Router_Upgrade","Landline, Streaming_Bundle",Router_Upgrade,0.03177777777777778,0.6589861751152074,2.0367017774851877
+"Antivirus, Device_Installment, Streaming_Bundle + Home_Internet","Antivirus, Device_Installment, Streaming_Bundle",Home_Internet,0.022222222222222223,0.78125,2.0216359976998275
+"Antivirus, Device_Installment, Home_Internet + Streaming_Bundle","Antivirus, Device_Installment, Home_Internet",Streaming_Bundle,0.022222222222222223,0.5434782608695652,2.017864829961257
+"Device_Installment, Home_Internet, Router_Upgrade + Streaming_Bundle","Device_Installment, Home_Internet, Router_Upgrade",Streaming_Bundle,0.02,0.5421686746987953,2.0130025050697844
+"Home_Internet, Mobile_Data_Pack, Mobile_Wallet + Extra_Minutes","Home_Internet, Mobile_Data_Pack, Mobile_Wallet",Extra_Minutes,0.022,0.6513157894736842,2.012995228455755
+"Extra_Minutes, Home_Internet, Mobile_Data_Pack, Router_Upgrade + Streaming_Bundle","Extra_Minutes, Home_Internet, Mobile_Data_Pack, Router_Upgrade",Streaming_Bundle,0.021555555555555557,0.5388888888888889,2.0008250825082508
+"Device_Installment, Streaming_Bundle + Home_Internet, Router_Upgrade","Device_Installment, Streaming_Bundle","Home_Internet, Router_Upgrade",0.02,0.6,1.9926199261992619
+"Extra_Minutes, Home_Internet, Router_Upgrade + Streaming_Bundle","Extra_Minutes, Home_Internet, Router_Upgrade",Streaming_Bundle,0.04688888888888889,0.5341772151898735,1.9833312445168572
+"Antivirus, Streaming_Bundle + Home_Internet","Antivirus, Streaming_Bundle",Home_Internet,0.03133333333333333,0.7663043478260868,1.9829612220916566
+"Home_Internet, Roaming_Pack + Streaming_Bundle","Home_Internet, Roaming_Pack",Streaming_Bundle,0.023333333333333334,0.5329949238578681,1.978941548977233
+"Mobile_Data_Pack, Streaming_Bundle + Home_Internet, Router_Upgrade","Mobile_Data_Pack, Streaming_Bundle","Home_Internet, Router_Upgrade",0.07288888888888889,0.593128390596745,1.969799083162622
+"Antivirus, Router_Upgrade + Streaming_Bundle","Antivirus, Router_Upgrade",Streaming_Bundle,0.025333333333333333,0.5302325581395348,1.968685240617085
+"Streaming_Bundle + Home_Internet, Router_Upgrade",Streaming_Bundle,"Home_Internet, Router_Upgrade",0.15955555555555556,0.5924092409240925,1.9674107632165434
+"Home_Internet, Router_Upgrade + Streaming_Bundle","Home_Internet, Router_Upgrade",Streaming_Bundle,0.15955555555555556,0.529889298892989,1.9674107632165434
+"Extra_Minutes, Mobile_Data_Pack, Streaming_Bundle + Home_Internet, Router_Upgrade","Extra_Minutes, Mobile_Data_Pack, Streaming_Bundle","Home_Internet, Router_Upgrade",0.021555555555555557,0.5914634146341463,1.9642696426964268
+"Extra_Minutes, Home_Internet + Streaming_Bundle","Extra_Minutes, Home_Internet",Streaming_Bundle,0.059111111111111114,0.5267326732673268,1.9556906185668075
+"Antivirus, Home_Internet + Streaming_Bundle","Antivirus, Home_Internet",Streaming_Bundle,0.03133333333333333,0.5261194029850745,1.953413624944584
+"Device_Installment, Router_Upgrade + Streaming_Bundle","Device_Installment, Router_Upgrade",Streaming_Bundle,0.02022222222222222,0.5260115606936415,1.953013220397184
+"Home_Internet, Mobile_Data_Pack, Router_Upgrade + Streaming_Bundle","Home_Internet, Mobile_Data_Pack, Router_Upgrade",Streaming_Bundle,0.07288888888888889,0.5231259968102073,1.9422994931072055
+"Device_Installment, Streaming_Bundle + Home_Internet","Device_Installment, Streaming_Bundle",Home_Internet,0.024888888888888887,0.7466666666666666,1.932144910868315
+"Device_Installment, Home_Internet + Streaming_Bundle","Device_Installment, Home_Internet",Streaming_Bundle,0.024888888888888887,0.5185185185185185,1.9251925192519252
+"Extra_Minutes, Home_Internet, Mobile_Data_Pack + Streaming_Bundle","Extra_Minutes, Home_Internet, Mobile_Data_Pack",Streaming_Bundle,0.025777777777777778,0.5178571428571429,1.922736916548798
+"Antivirus, Streaming_Bundle + Router_Upgrade","Antivirus, Streaming_Bundle",Router_Upgrade,0.025333333333333333,0.6195652173913043,1.9148650262780698
+"Extra_Minutes, Streaming_Bundle + Home_Internet, Router_Upgrade","Extra_Minutes, Streaming_Bundle","Home_Internet, Router_Upgrade",0.04688888888888889,0.5749318801089918,1.909367867520637
+"Roaming_Pack, Streaming_Bundle + Home_Internet","Roaming_Pack, Streaming_Bundle",Home_Internet,0.023333333333333334,0.7342657342657343,1.9000550915444534
+"Extra_Minutes, Mobile_Data_Pack, Router_Upgrade + Streaming_Bundle","Extra_Minutes, Mobile_Data_Pack, Router_Upgrade",Streaming_Bundle,0.021555555555555557,0.5105263157894737,1.8955184992183431
+"Family_Line, Router_Upgrade + Mobile_Data_Pack","Family_Line, Router_Upgrade",Mobile_Data_Pack,0.028888888888888888,0.9774436090225563,1.8813072029946551
+"Family_Line, Home_Internet, Router_Upgrade + Mobile_Data_Pack","Family_Line, Home_Internet, Router_Upgrade",Mobile_Data_Pack,0.02688888888888889,0.9758064516129032,1.8781561301360414
+"Family_Line, Home_Internet + Mobile_Data_Pack","Family_Line, Home_Internet",Mobile_Data_Pack,0.03422222222222222,0.9746835443037974,1.875994845751535
+"Extra_Minutes, Streaming_Bundle + Home_Internet","Extra_Minutes, Streaming_Bundle",Home_Internet,0.059111111111111114,0.7247956403269754,1.8755493855499652
+"Device_Installment, Streaming_Bundle + Router_Upgrade","Device_Installment, Streaming_Bundle",Router_Upgrade,0.02022222222222222,0.6066666666666667,1.8750000000000002
+"Extra_Minutes, Home_Internet, Mobile_Wallet + Streaming_Bundle","Extra_Minutes, Home_Internet, Mobile_Wallet",Streaming_Bundle,0.024444444444444446,0.5045871559633028,1.873467163230085
+Streaming_Bundle + Home_Internet,Streaming_Bundle,Home_Internet,0.19466666666666665,0.7227722772277227,1.870313540842296
+Home_Internet + Streaming_Bundle,Home_Internet,Streaming_Bundle,0.19466666666666665,0.503737780333525,1.870313540842296
+"Extra_Minutes, Router_Upgrade + Streaming_Bundle","Extra_Minutes, Router_Upgrade",Streaming_Bundle,0.04755555555555555,0.5035294117647059,1.8695398951659874
+"Mobile_Wallet, Streaming_Bundle + Home_Internet, Router_Upgrade","Mobile_Wallet, Streaming_Bundle","Home_Internet, Router_Upgrade",0.027555555555555555,0.5610859728506787,1.863385149688601
+"Family_Line, Streaming_Bundle + Mobile_Data_Pack","Family_Line, Streaming_Bundle",Mobile_Data_Pack,0.024,0.9642857142857144,1.8559819137235736
+Family_Line + Mobile_Data_Pack,Family_Line,Mobile_Data_Pack,0.09488888888888888,0.9595505617977528,1.8468680616295499
+Streaming_Bundle + Router_Upgrade,Streaming_Bundle,Router_Upgrade,0.1608888888888889,0.5973597359735974,1.8462354477205964
+"Mobile_Data_Pack, Streaming_Bundle + Router_Upgrade","Mobile_Data_Pack, Streaming_Bundle",Router_Upgrade,0.07333333333333333,0.596745027124774,1.8443355920751943
+"Mobile_Data_Pack, Streaming_Bundle + Home_Internet","Mobile_Data_Pack, Streaming_Bundle",Home_Internet,0.08755555555555555,0.7124773960216998,1.8436735377214775
+"Extra_Minutes, Mobile_Wallet, Streaming_Bundle + Home_Internet","Extra_Minutes, Mobile_Wallet, Streaming_Bundle",Home_Internet,0.024444444444444446,0.7096774193548387,1.8364280546847467
+"Extra_Minutes, Family_Line + Mobile_Data_Pack","Extra_Minutes, Family_Line",Mobile_Data_Pack,0.026444444444444444,0.9520000000000001,1.8323353293413176
+"Extra_Minutes, Mobile_Data_Pack, Streaming_Bundle + Home_Internet","Extra_Minutes, Mobile_Data_Pack, Streaming_Bundle",Home_Internet,0.025777777777777778,0.7073170731707317,1.8303202008443316
+"Extra_Minutes, Mobile_Data_Pack, Streaming_Bundle + Router_Upgrade","Extra_Minutes, Mobile_Data_Pack, Streaming_Bundle",Router_Upgrade,0.021555555555555557,0.5914634146341463,1.828011927097293
+"Mobile_Wallet, Streaming_Bundle + Home_Internet","Mobile_Wallet, Streaming_Bundle",Home_Internet,0.034666666666666665,0.7058823529411764,1.8266075838040794
+"Extra_Minutes, Streaming_Bundle + Router_Upgrade","Extra_Minutes, Streaming_Bundle",Router_Upgrade,0.04755555555555555,0.5831062670299727,1.8021828307931849
+"Landline + Home_Internet, Router_Upgrade",Landline,"Home_Internet, Router_Upgrade",0.07244444444444445,0.5361842105263159,1.7806855700135953
+"Home_Internet, Landline + Router_Upgrade","Home_Internet, Landline",Router_Upgrade,0.07244444444444445,0.5759717314487633,1.7801324117578539
+"Mobile_Wallet, Streaming_Bundle + Router_Upgrade","Mobile_Wallet, Streaming_Bundle",Router_Upgrade,0.028,0.5701357466063348,1.7620953706926556
+"Landline, Mobile_Data_Pack + Home_Internet, Router_Upgrade","Landline, Mobile_Data_Pack","Home_Internet, Router_Upgrade",0.03222222222222222,0.5215827338129496,1.732193580928615
+Mobile_Wallet + Extra_Minutes,Mobile_Wallet,Extra_Minutes,0.12555555555555556,0.558300395256917,1.7255163314945925
+"Home_Internet, Landline, Mobile_Data_Pack + Router_Upgrade","Home_Internet, Landline, Mobile_Data_Pack",Router_Upgrade,0.03222222222222222,0.5555555555555555,1.717032967032967
+Landline + Router_Upgrade,Landline,Router_Upgrade,0.07244444444444445,0.5361842105263159,1.6571627385772127
+"Landline, Mobile_Data_Pack + Router_Upgrade","Landline, Mobile_Data_Pack",Router_Upgrade,0.03222222222222222,0.5215827338129496,1.6120345481856273
+"Cloud_Storage, Streaming_Bundle + Home_Internet","Cloud_Storage, Streaming_Bundle",Home_Internet,0.07244444444444445,0.5927272727272728,1.5337968529457893
+"Cloud_Storage, Extra_Minutes, Streaming_Bundle + Home_Internet","Cloud_Storage, Extra_Minutes, Streaming_Bundle",Home_Internet,0.021777777777777778,0.5903614457831325,1.5276748165750986
+"Cloud_Storage, Mobile_Data_Pack, Streaming_Bundle + Home_Internet","Cloud_Storage, Mobile_Data_Pack, Streaming_Bundle",Home_Internet,0.03088888888888889,0.5815899581589958,1.504976890003152
+"Cloud_Storage, Mobile_Data_Pack + Home_Internet","Cloud_Storage, Mobile_Data_Pack",Home_Internet,0.036222222222222225,0.5077881619937695,1.314000419190318
+Cloud_Storage + Home_Internet,Cloud_Storage,Home_Internet,0.08355555555555555,0.5026737967914439,1.3007660066483597

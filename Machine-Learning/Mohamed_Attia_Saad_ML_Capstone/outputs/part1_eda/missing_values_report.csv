@@ -1,0 +1,6 @@
+dataset,column,missing_count,missing_percentage
+customers,age,90,2.9850746268656714
+customers,payment_method,60,1.9900497512437811
+customers,data_usage_gb,90,2.9850746268656714
+customers,voice_minutes,60,1.9900497512437811
+usage_behavior,social_media_hours_week,25,1.25

@@ -1,0 +1,7 @@
+customer_segment,total_customers,churned_customers,average_monthly_bill,average_tenure,average_data_usage,average_support_calls,customer_percentage,churn_rate,marketing_recommendation
+0,565,150,410.14,24.73,30.01,1.21,28.25,26.55,Prioritize customer retention campaigns; Offer premium or higher-capacity data packages; Provide personalized pricing and loyalty offers
+1,418,95,400.77,24.49,26.77,1.29,20.9,22.73,Provide personalized pricing and loyalty offers
+2,523,138,402.17,22.27,29.24,1.32,26.15,26.39,Prioritize customer retention campaigns; Offer premium or higher-capacity data packages; Provide personalized pricing and loyalty offers
+3,454,110,421.57,23.79,30.09,1.28,22.7,24.23,Offer premium or higher-capacity data packages; Provide personalized pricing and loyalty offers
+4,23,8,376.07,14.61,27.65,1.39,1.15,34.78,Prioritize customer retention campaigns; Improve customer support and follow-up
+5,17,6,393.59,20.47,25.21,1.71,0.85,35.29,Prioritize customer retention campaigns; Improve customer support and follow-up

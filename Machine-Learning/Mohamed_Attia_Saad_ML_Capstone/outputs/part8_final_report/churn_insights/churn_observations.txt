@@ -1,0 +1,9 @@
+CUSTOMER CHURN INSIGHTS
+
+- contract_type: Monthly has the highest observed churn rate (41.29%).
+- plan: Premium has the highest observed churn rate (54.49%).
+- payment_method: Cash at store has the highest observed churn rate (31.02%).
+- governorate: Sharqia has the highest observed churn rate (30.17%).
+- Churned customers have lower average tenure.
+- Churned customers make more support calls on average.
+- Churned customers have more late payments on average.

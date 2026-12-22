@@ -1,0 +1,6 @@
+Algorithm,K,Silhouette Score
+KMeans PCA,6,0.66763883130656
+DBSCAN,4,0.5647837509256495
+KMeans Original,6,0.5567972371617446
+Hierarchical ward,6,0.5565106501490099
+Hierarchical average,6,0.4650327325185489

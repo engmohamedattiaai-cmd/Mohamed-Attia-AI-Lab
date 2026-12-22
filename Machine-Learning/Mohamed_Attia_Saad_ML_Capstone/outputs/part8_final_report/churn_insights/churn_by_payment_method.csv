@@ -1,0 +1,6 @@
+payment_method,total_customers,churned_customers,churn_rate
+Cash at store,864,268,31.02
+Mobile wallet,931,229,24.6
+Bank transfer,449,108,24.05
+,60,14,23.33
+Credit card,711,164,23.07

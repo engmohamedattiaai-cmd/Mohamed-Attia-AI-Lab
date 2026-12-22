@@ -1,0 +1,10 @@
+Metric,Value
+Total Customers,3015.0
+Overall Churn Rate (%),25.97
+Simple Regression R2,0.4390787714537986
+Multiple Regression R2,0.912311113077839
+Original KMeans Silhouette,0.5567972371617446
+PCA KMeans Silhouette,0.66763883130656
+Frequent Itemsets,335.0
+Association Rules,2019.0
+Strong Association Rules,524.0

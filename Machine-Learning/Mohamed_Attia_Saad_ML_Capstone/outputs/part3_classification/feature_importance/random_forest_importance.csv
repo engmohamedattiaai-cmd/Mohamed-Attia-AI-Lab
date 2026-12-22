@@ -1,0 +1,37 @@
+Feature,Importance
+num__tenure_months,0.15108869171490585
+num__monthly_bill_egp,0.12104131379479229
+num__data_usage_gb,0.09169784439112401
+cat__contract_type_Monthly,0.08359229003755267
+num__sms_count,0.055296032174656284
+num__voice_minutes,0.05512258191798341
+num__age,0.050125966439579464
+num__late_payments,0.04499330190053322
+num__support_calls,0.04100987258542895
+cat__contract_type_2-Year,0.03297309061695896
+cat__plan_Premium,0.031891454706147807
+num__num_services,0.03065202021603222
+cat__contract_type_1-Year,0.022379546083115837
+cat__plan_Basic,0.016497623779650195
+cat__plan_Standard,0.01124873276651486
+cat__has_home_internet_Yes,0.010862332909396573
+cat__has_home_internet_No,0.010811458239957834
+cat__governorate_Cairo,0.010576504852764752
+cat__gender_Female,0.01028659371588702
+cat__payment_method_Cash at store,0.01004558723456587
+cat__device_type_Android,0.00984943981410681
+cat__governorate_Giza,0.009651089131992377
+cat__payment_method_Credit card,0.008968141230759903
+cat__gender_Male,0.008897429097455533
+cat__device_type_iPhone,0.008637128415225776
+cat__payment_method_Mobile wallet,0.008498761641267852
+cat__payment_method_Bank transfer,0.007325259496558887
+cat__governorate_Alexandria,0.00683477723881382
+cat__governorate_Sharqia,0.005769957809888192
+cat__device_type_Other,0.005177973151588966
+cat__governorate_Aswan,0.005044833417655207
+cat__governorate_Minya,0.005002532708764287
+cat__governorate_Dakahlia,0.004833482830071264
+cat__governorate_Beni Suef,0.0046469360741571335
+cat__governorate_Gharbia,0.004349239990244094
+cat__governorate_Assiut,0.0043201778739018985

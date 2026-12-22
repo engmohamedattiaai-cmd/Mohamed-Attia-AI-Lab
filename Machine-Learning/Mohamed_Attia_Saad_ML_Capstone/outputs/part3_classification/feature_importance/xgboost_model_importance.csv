@@ -1,0 +1,37 @@
+Feature,Importance
+cat__contract_type_Monthly,0.22823854
+cat__contract_type_1-Year,0.074012995
+cat__governorate_Gharbia,0.06498934
+num__monthly_bill_egp,0.05483763
+num__tenure_months,0.046990324
+cat__contract_type_2-Year,0.039861694
+num__late_payments,0.034259673
+cat__has_home_internet_No,0.028292695
+num__support_calls,0.025338557
+cat__plan_Basic,0.025231207
+cat__governorate_Assiut,0.021883471
+cat__governorate_Giza,0.02131069
+cat__governorate_Aswan,0.020332038
+cat__plan_Premium,0.018784
+cat__governorate_Cairo,0.018573284
+num__data_usage_gb,0.018247804
+cat__payment_method_Bank transfer,0.018187197
+cat__payment_method_Credit card,0.01755876
+cat__gender_Female,0.01748982
+cat__governorate_Minya,0.017127488
+cat__plan_Standard,0.016935918
+num__sms_count,0.01566132
+num__num_services,0.015322172
+cat__device_type_iPhone,0.015313116
+cat__governorate_Alexandria,0.015267434
+cat__device_type_Other,0.014959312
+num__age,0.014521365
+cat__payment_method_Cash at store,0.014241534
+cat__device_type_Android,0.013923558
+num__voice_minutes,0.013449695
+cat__payment_method_Mobile wallet,0.01290497
+cat__governorate_Beni Suef,0.011730776
+cat__governorate_Sharqia,0.011095366
+cat__governorate_Dakahlia,0.003126258
+cat__gender_Male,0.0
+cat__has_home_internet_Yes,0.0

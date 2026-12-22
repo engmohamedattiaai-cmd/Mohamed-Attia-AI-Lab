@@ -1,0 +1,2 @@
+eps,min_samples,n_clusters,noise_points,noise_percentage,silhouette_score
+1.300215505769084,24,4,69,3.45,0.5647837509256495

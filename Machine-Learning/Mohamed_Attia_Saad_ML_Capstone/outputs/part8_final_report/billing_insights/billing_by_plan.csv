@@ -1,0 +1,4 @@
+plan,customer_count,average_monthly_bill,median_monthly_bill
+Premium,635,729.21,707.74
+Standard,1191,409.75,402.3
+Basic,1189,236.58,236.47
