@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/raw/*
+data/processed/*
+data/splits/*
+outputs/checkpoints/*
+outputs/plots/*
+outputs/reports/*
+logs/*
+!.gitkeep

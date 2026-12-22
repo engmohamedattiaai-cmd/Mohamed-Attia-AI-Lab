@@ -1,0 +1,251 @@
+DEEP LEARNING-BASED POTATO LEAF DISEASE DETECTION AND CLASSIFICATION
+
+Course: AI303 – Neural Networks
+Academic Year: Fall 2026–2027
+Section Group: C06
+Project Type: Research Paper Implementation and Model Comparison
+
+==================================================
+TEAM MEMBERS
+==================================================
+
+1. Mohamed Attia – 202403304
+2. Eyad Mahmoud Abbas – 202302032
+3. Ahmed Emad Ashry – 202401288
+4. Mohamed Hesham Barakat – 202500860
+5. Hazem Yasser – 202402781
+
+==================================================
+ABSTRACT
+==================================================
+
+Potato diseases can significantly affect agricultural productivity and food security. Early and accurate disease identification can help farmers take appropriate action and reduce potential crop losses.
+
+This project investigates deep learning techniques for classifying potato leaf images into three categories: Early Blight, Healthy, and Late Blight. Four neural network architectures were implemented and evaluated: Custom CNN, ResNet18, MobileNetV2, and a Dual-Branch CNN-Transformer model inspired by a recent research paper published in 2025.
+
+The dataset contains 4,072 images divided into training, validation, and testing sets. All models were evaluated using the same test set of 405 images. The experimental results show that MobileNetV2 achieved the highest test accuracy of 98.77%, with a precision of 98.79%, recall of 98.77%, and F1-score of 98.77%.
+
+These results demonstrate the potential of deep learning models for automated potato leaf disease classification.
+
+==================================================
+1. INTRODUCTION
+==================================================
+
+Agriculture is an essential sector for food production and economic development. Potato crops are vulnerable to diseases that can reduce both crop quality and yield.
+
+Traditional disease identification often depends on visual inspection, which may be time-consuming and require agricultural expertise.
+
+Deep learning, particularly Convolutional Neural Networks (CNNs), provides an effective approach for extracting visual features and automatically classifying plant diseases.
+
+The objective of this project is to implement and compare multiple deep learning architectures for potato leaf disease classification and investigate their performance on a shared test dataset.
+
+==================================================
+2. RESEARCH PAPER
+==================================================
+
+The project is based on the following research paper:
+
+Title:
+A dual-branch model combining convolution and vision transformer for crop disease classification.
+
+Authors:
+Qingduan Meng, Jiadong Guo, Hui Zhang, Yaoqi Zhou, and Xiaoling Zhang.
+
+Publication Year: 2025
+
+Journal: PLOS ONE, Volume 20, Issue 4.
+
+DOI: 10.1371/journal.pone.0321753
+
+Link:
+https://doi.org/10.1371/journal.pone.0321753
+
+The paper proposes a hybrid architecture combining CNN and Vision Transformer components. The CNN branch extracts local visual features, while the Transformer branch captures global relationships. The original architecture also introduces a learnable feature-fusion strategy and specialized Transformer components.
+
+The paper reports 98.78% accuracy on its Potato Leaf dataset.
+
+==================================================
+3. DATASET DESCRIPTION
+==================================================
+
+The project uses the Potato Leaf Disease dataset associated with the selected research paper.
+
+The dataset contains three classes:
+
+- Early_Blight
+- Healthy
+- Late_Blight
+
+3.1 DATASET DISTRIBUTION
+
+Class           Training    Validation    Testing    Total
+
+Early_Blight    1,303       163           162        1,628
+Healthy         816         102           102        1,020
+Late_Blight     1,132       151           141        1,424
+
+TOTAL           3,251       416           405        4,072
+
+3.2 DATASET PREPARATION
+
+The dataset was organized into separate training, validation, and testing directories.
+
+Image integrity was checked, and all 4,072 images were successfully verified as readable.
+
+The same testing split of 405 images was used to evaluate all four models, ensuring consistency in the experimental comparison.
+
+3.3 DATASET COUNT DISCREPANCY
+
+The selected paper reports 4,062 images for its Potato Leaf dataset, whereas the downloaded dataset used in this project contains 4,072 images.
+
+The difference is 10 images, all associated with the Late_Blight class in the local dataset.
+
+This discrepancy is documented rather than silently modifying the reported dataset counts.
+
+==================================================
+4. METHODOLOGY
+==================================================
+
+The project follows these main stages:
+
+1. Dataset organization and verification.
+2. Image preprocessing and DataLoader preparation.
+3. Implementation of four deep learning architectures.
+4. Model training using the training dataset.
+5. Validation and model checkpoint selection.
+6. Evaluation using the independent testing dataset.
+7. Performance comparison and visualization.
+
+4.1 IMPLEMENTED MODELS
+
+1. Custom CNN
+
+A convolutional neural network developed specifically for this project. It consists of convolutional layers, batch normalization, ReLU activation, max pooling, and fully connected classification layers.
+
+2. ResNet18
+
+A residual convolutional neural network using pretrained ImageNet weights. Its final classification layer was adapted for the three potato leaf classes.
+
+3. MobileNetV2
+
+A lightweight convolutional neural network using pretrained ImageNet weights. Its architecture is designed to provide efficient feature extraction with relatively low computational requirements.
+
+4. Dual-Branch CNN-Transformer
+
+A hybrid implementation inspired by the selected research paper. It uses a ResNet18-based CNN branch and a Vision Transformer branch to extract complementary visual features. Their feature representations are combined and passed to a classification layer.
+
+IMPORTANT IMPLEMENTATION NOTE:
+
+The implemented Dual-Branch model is an approximation inspired by the research paper, not an exact reproduction of its proposed architecture. In particular, the project uses pretrained feature extractors with frozen branches and a trainable classification head, rather than reproducing all the paper's specialized modules and training procedures.
+
+4.2 EVALUATION METRICS
+
+The models were evaluated using the following metrics:
+
+- Test Loss: Measures the classification error according to the loss function.
+- Accuracy: Measures the proportion of correctly classified images.
+- Precision: Measures the reliability of positive class predictions.
+- Recall: Measures the proportion of actual class samples correctly identified.
+- F1-score: Represents the harmonic mean of precision and recall.
+
+Classification reports and confusion matrices were also generated to provide class-level performance analysis.
+
+==================================================
+5. EXPERIMENTAL RESULTS
+==================================================
+
+All four models were evaluated using the same 405-image test dataset.
+
+5.1 OVERALL PERFORMANCE
+
+Model           Test Loss   Accuracy   Precision   Recall     F1-score
+
+Custom CNN      0.0851      97.28%     97.30%      97.28%     97.29%
+ResNet18        0.0994      97.53%     97.63%      97.53%     97.53%
+MobileNetV2     0.0379      98.77%     98.79%      98.77%     98.77%
+Dual-Branch     0.1233      97.04%     97.16%      97.04%     97.04%
+
+5.2 BEST PERFORMING MODEL
+
+MobileNetV2 achieved the best overall performance among the implemented models.
+
+It correctly classified 400 out of 405 test images, corresponding to an accuracy of 98.77%.
+
+Its performance was higher than the other three implemented architectures on the shared test set.
+
+5.3 TRAINING HISTORY
+
+The recorded training histories were used to examine training and validation accuracy and loss.
+
+The number of recorded epochs was:
+
+- Custom CNN: 20 epochs.
+- ResNet18: 7 epochs.
+- MobileNetV2: 15 epochs.
+- Dual-Branch: 3 epochs.
+
+The ResNet18 and Dual-Branch experiments stopped before their configured maximum epochs due to early stopping.
+
+==================================================
+6. COMPARISON WITH THE RESEARCH PAPER
+==================================================
+
+The selected paper reports 98.78% accuracy on its Potato Leaf dataset.
+
+The best-performing model in this project, MobileNetV2, achieved 98.77% accuracy.
+
+Research paper proposed model: 98.78%
+Project MobileNetV2: 98.77%
+
+The numerical difference is approximately 0.01 percentage points.
+
+However, this should not be interpreted as a direct reproduction or a controlled comparison. The project uses a different architecture, implementation, training configuration, and potentially different dataset split and evaluation conditions.
+
+The project's Dual-Branch implementation is also an approximation rather than the exact proposed architecture in the paper.
+
+==================================================
+7. LIMITATIONS
+==================================================
+
+The following limitations should be considered when interpreting the results:
+
+1. Dataset discrepancy:
+The local dataset contains 4,072 images, while the paper reports 4,062 images.
+
+2. Dual-Branch approximation:
+The implemented hybrid architecture does not reproduce every component of the original research architecture.
+
+3. Different image sizes:
+Custom CNN was trained using 224 × 224 images but evaluated using 160 × 160 images. This inconsistency may affect its evaluation results and should be considered when comparing it with the other models.
+
+4. Computational limitations:
+The available GPU memory limited the training configurations, particularly for the Dual-Branch model.
+
+5. Dataset conditions:
+Performance on a curated dataset does not guarantee identical performance on real-world field images with different lighting, backgrounds, and environmental conditions.
+
+==================================================
+8. CONCLUSION
+==================================================
+
+This project implemented and evaluated four deep learning architectures for potato leaf disease classification.
+
+The experimental results demonstrate that all four models achieved high classification accuracy on the testing dataset.
+
+MobileNetV2 achieved the highest accuracy of 98.77%, making it the best-performing model in the conducted experiments.
+
+The project also demonstrates the importance of comparing different neural network architectures using consistent testing data and multiple evaluation metrics.
+
+Future work may include reproducing the original Dual-Branch architecture more closely, evaluating models on real-world field images, and investigating model efficiency and generalization under different environmental conditions.
+
+==================================================
+9. REFERENCES
+==================================================
+
+Meng, Q., Guo, J., Zhang, H., Zhou, Y., & Zhang, X. (2025). A dual-branch model combining convolution and vision transformer for crop disease classification. PLOS ONE, 20(4), e0321753.
+
+https://doi.org/10.1371/journal.pone.0321753
+
+==================================================
+END OF REPORT
+==================================================
