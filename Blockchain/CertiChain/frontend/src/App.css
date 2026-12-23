@@ -1,0 +1,395 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+  color: #172033;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 260px;
+  background: #111c35;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  color: #35d6c2;
+  font-size: 25px;
+}
+
+.subtitle {
+  color: #a9b4c9;
+  font-size: 12px;
+  margin: 10px 0 40px;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+nav button {
+  padding: 14px;
+  background: transparent;
+  border: none;
+  color: #c6cee0;
+  text-align: left;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+nav button:hover,
+nav button.active {
+  background: #243654;
+  color: #35d6c2;
+}
+
+.wallet {
+  margin-top: auto;
+  padding: 14px 5px;
+  color: #35d6c2;
+  font-size: 13px;
+}
+
+.main {
+  flex: 1;
+  padding: 35px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+  gap: 15px;
+}
+
+header h1 {
+  font-size: 28px;
+}
+
+header p {
+  color: #7d8799;
+  margin-top: 8px;
+}
+
+button {
+  cursor: pointer;
+}
+
+.connect,
+.primary {
+  background: #16a995;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 22px;
+}
+
+.welcome {
+  background: linear-gradient(120deg, #152744, #176e79);
+  color: white;
+  padding: 35px;
+  border-radius: 14px;
+  margin-bottom: 30px;
+}
+
+.welcome h2 {
+  margin-bottom: 15px;
+  font-size: 25px;
+}
+
+.welcome p {
+  color: #d2e9e8;
+  line-height: 1.6;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card,
+.panel {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px #1720330c;
+}
+
+.card h3 {
+  color: #778196;
+  font-size: 14px;
+}
+
+.card h2 {
+  margin-top: 20px;
+  font-size: 32px;
+  color: #16a995;
+}
+
+.panel {
+  max-width: 650px;
+}
+
+.panel h2 {
+  margin-bottom: 25px;
+}
+
+.panel input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #dce2eb;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.danger {
+  background: #dc5353;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 8px;
+}
+
+@media (max-width: 800px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .main {
+    padding: 20px;
+  }
+
+  header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+.error {
+  color: #dc5353;
+  background: #fff0f0;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.success {
+  color: #12856f;
+  background: #e8f8f4;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  overflow-wrap: anywhere;
+}
+
+.connect:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Certificate Details */
+
+.certificate-details {
+  margin-top: 30px;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e5e9ef;
+}
+
+.certificate-details h2 {
+  margin-bottom: 22px;
+  color: #172b4d;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 16px;
+  background: #f7f9fc;
+  border-radius: 8px;
+  min-width: 0;
+}
+
+.detail-item span {
+  color: #68778d;
+  font-size: 13px;
+}
+
+.detail-item strong {
+  color: #172b4d;
+  overflow-wrap: anywhere;
+}
+
+.detail-item.full-width {
+  grid-column: 1 / -1;
+}
+
+.hash-value {
+  font-size: 13px;
+  word-break: break-all;
+}
+
+.status-active {
+  color: #12856f !important;
+}
+
+.status-revoked {
+  color: #dc5353 !important;
+}
+
+@media (max-width: 650px) {
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-item.full-width {
+    grid-column: auto;
+  }
+}
+
+/* QR Code Section */
+
+.qr-section {
+  margin-top: 30px;
+  padding: 25px;
+  background: #f7f9fc;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.qr-section h3 {
+  color: #172b4d;
+  margin-bottom: 10px;
+}
+
+.qr-section p {
+  color: #68778d;
+  margin-bottom: 20px;
+}
+
+.qr-section canvas {
+  display: block;
+  margin: 0 auto 20px;
+  max-width: 100%;
+  height: auto;
+}
+
+.qr-section button {
+  margin: 10px auto 0;
+}
+
+.hash-box {
+  margin-top: 20px;
+  padding: 18px;
+  background: #f0f7ff;
+  border: 1px solid #c9def5;
+  border-radius: 10px;
+}
+
+.hash-box strong {
+  display: block;
+  color: #172b4d;
+  margin-bottom: 10px;
+}
+
+.hash-box p {
+  color: #1769aa;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  font-family: monospace;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.hash-value {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  font-family: monospace;
+  font-size: 13px;
+}
+
+/* Tampering Detection */
+.tampering-section {
+  margin-top: 30px;
+  padding: 25px;
+  background: #f7f9fc;
+  border-radius: 12px;
+}
+
+.tampering-section h3 {
+  color: #172b4d;
+  margin-bottom: 12px;
+}
+
+.tampering-section p {
+  color: #68778d;
+  margin-bottom: 18px;
+}
+
+.tampering-section label {
+  display: block;
+  margin: 12px 0 7px;
+  color: #172b4d;
+  font-weight: 600;
+}
+
+.tampering-section input {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.tampering-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.tampering-result {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.tampering-result p {
+  margin-top: 8px;
+  margin-bottom: 0;
+  font-weight: normal;
+}
