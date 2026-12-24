@@ -212,7 +212,7 @@ CertiChain/
 
 GitHub: [@engmohamedattiaai-cmd](https://github.com/engmohamedattiaai-cmd)
 
-Frontend:[@http://localhost:5173/)
+Frontend: [Open CertiChain](http://localhost:5173/)
 
 ## 📜 License
 
